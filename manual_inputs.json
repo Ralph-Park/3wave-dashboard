@@ -4,19 +4,19 @@
     "manual_scores": "지표 key → { score: -2..2 정수 또는 null, basis: 근거 텍스트, evidence_url: 근거 기사 URL, entered_at: YYYY-MM-DD }",
     "small_wave_candidates": "종목 배열. conditions 의 4개 항목은 true / false / null."
   },
-  "updated_at": "2026-12-02T14:17:27.259156+00:00",
+  "updated_at": "2026-12-03T18:36:40.393684+00:00",
   "manual_scores": {},
   "small_wave_candidates": [
     {
-      "ticker": "GILD",
-      "search_ticker": "GILD",
-      "company_en": "Gilead Sciences",
-      "company_ko": "Gilead Sciences",
+      "ticker": "PANW",
+      "search_ticker": "PANW",
+      "company_en": "Palo Alto Networks",
+      "company_ko": "Palo Alto Networks",
       "market": "US",
       "auto_selected": true,
-      "rs_score": 87.0,
+      "rs_score": 98.6,
       "rank": 1,
-      "selected_at": "2026-12-02",
+      "selected_at": "2026-12-03",
       "conditions": {
         "capacity_gap": {
           "value": null,
@@ -45,15 +45,52 @@
       }
     },
     {
-      "ticker": "PANW",
-      "search_ticker": "PANW",
-      "company_en": "Palo Alto Networks",
-      "company_ko": "Palo Alto Networks",
+      "ticker": "CRWD",
+      "search_ticker": "CRWD",
+      "company_en": "CrowdStrike Holdings",
+      "company_ko": "CrowdStrike Holdings",
       "market": "US",
       "auto_selected": true,
-      "rs_score": 82.3,
+      "rs_score": 96.4,
       "rank": 2,
-      "selected_at": "2026-12-02",
+      "selected_at": "2026-12-03",
+      "conditions": {
+        "capacity_gap": {
+          "value": null,
+          "basis": "",
+          "evidence_url": "",
+          "entered_at": null
+        },
+        "supply_locked": {
+          "value": null,
+          "basis": "",
+          "evidence_url": "",
+          "entered_at": null
+        },
+        "pricing_power": {
+          "value": null,
+          "basis": "",
+          "evidence_url": "",
+          "entered_at": null
+        },
+        "theme_bottleneck": {
+          "value": null,
+          "basis": "",
+          "evidence_url": "",
+          "entered_at": null
+        }
+      }
+    },
+    {
+      "ticker": "GILD",
+      "search_ticker": "GILD",
+      "company_en": "Gilead Sciences",
+      "company_ko": "Gilead Sciences",
+      "market": "US",
+      "auto_selected": true,
+      "rs_score": 83.9,
+      "rank": 3,
+      "selected_at": "2026-12-03",
       "conditions": {
         "capacity_gap": {
           "value": null,
@@ -88,9 +125,9 @@
       "company_ko": "Walt Disney Company (The)",
       "market": "US",
       "auto_selected": true,
-      "rs_score": 82.1,
-      "rank": 3,
-      "selected_at": "2026-12-02",
+      "rs_score": 80.3,
+      "rank": 4,
+      "selected_at": "2026-12-03",
       "conditions": {
         "capacity_gap": {
           "value": null,
@@ -125,46 +162,9 @@
       "company_ko": "Eli Lilly and Company",
       "market": "US",
       "auto_selected": true,
-      "rs_score": 80.4,
-      "rank": 4,
-      "selected_at": "2026-12-02",
-      "conditions": {
-        "capacity_gap": {
-          "value": null,
-          "basis": "",
-          "evidence_url": "",
-          "entered_at": null
-        },
-        "supply_locked": {
-          "value": null,
-          "basis": "",
-          "evidence_url": "",
-          "entered_at": null
-        },
-        "pricing_power": {
-          "value": null,
-          "basis": "",
-          "evidence_url": "",
-          "entered_at": null
-        },
-        "theme_bottleneck": {
-          "value": null,
-          "basis": "",
-          "evidence_url": "",
-          "entered_at": null
-        }
-      }
-    },
-    {
-      "ticker": "V",
-      "search_ticker": "V",
-      "company_en": "Visa",
-      "company_ko": "Visa",
-      "market": "US",
-      "auto_selected": true,
-      "rs_score": 77.5,
+      "rs_score": 80.2,
       "rank": 5,
-      "selected_at": "2026-12-02",
+      "selected_at": "2026-12-03",
       "conditions": {
         "capacity_gap": {
           "value": null,
@@ -201,7 +201,7 @@
       "auto_selected": true,
       "rs_score": 94.2,
       "rank": 1,
-      "selected_at": "2026-12-02",
+      "selected_at": "2026-12-03",
       "conditions": {
         "capacity_gap": {
           "value": null,
@@ -238,7 +238,7 @@
       "auto_selected": true,
       "rs_score": 91.6,
       "rank": 2,
-      "selected_at": "2026-12-02",
+      "selected_at": "2026-12-03",
       "conditions": {
         "capacity_gap": {
           "value": null,
@@ -275,7 +275,7 @@
       "auto_selected": true,
       "rs_score": 81.1,
       "rank": 3,
-      "selected_at": "2026-12-02",
+      "selected_at": "2026-12-03",
       "conditions": {
         "capacity_gap": {
           "value": null,
@@ -312,7 +312,7 @@
       "auto_selected": true,
       "rs_score": 66.8,
       "rank": 4,
-      "selected_at": "2026-12-02",
+      "selected_at": "2026-12-03",
       "conditions": {
         "capacity_gap": {
           "value": null,
@@ -349,7 +349,7 @@
       "auto_selected": true,
       "rs_score": 64.7,
       "rank": 5,
-      "selected_at": "2026-12-02",
+      "selected_at": "2026-12-03",
       "conditions": {
         "capacity_gap": {
           "value": null,
