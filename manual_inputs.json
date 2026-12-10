@@ -4,7 +4,7 @@
     "manual_scores": "지표 key → { score: -2..2 정수 또는 null, basis: 근거 텍스트, evidence_url: 근거 기사 URL, entered_at: YYYY-MM-DD }",
     "small_wave_candidates": "종목 배열. conditions 의 4개 항목은 true / false / null."
   },
-  "updated_at": "2026-12-09T02:16:17.250391+00:00",
+  "updated_at": "2026-12-10T06:32:41.721078+00:00",
   "manual_scores": {},
   "small_wave_candidates": [
     {
@@ -16,7 +16,7 @@
       "auto_selected": true,
       "rs_score": 98.3,
       "rank": 1,
-      "selected_at": "2026-12-09",
+      "selected_at": "2026-12-10",
       "conditions": {
         "capacity_gap": {
           "value": null,
@@ -51,9 +51,9 @@
       "company_ko": "Amgen",
       "market": "US",
       "auto_selected": true,
-      "rs_score": 90.2,
+      "rs_score": 92.5,
       "rank": 2,
-      "selected_at": "2026-12-09",
+      "selected_at": "2026-12-10",
       "conditions": {
         "capacity_gap": {
           "value": null,
@@ -88,46 +88,9 @@
       "company_ko": "CrowdStrike Holdings",
       "market": "US",
       "auto_selected": true,
-      "rs_score": 86.9,
+      "rs_score": 87.4,
       "rank": 3,
-      "selected_at": "2026-12-09",
-      "conditions": {
-        "capacity_gap": {
-          "value": null,
-          "basis": "",
-          "evidence_url": "",
-          "entered_at": null
-        },
-        "supply_locked": {
-          "value": null,
-          "basis": "",
-          "evidence_url": "",
-          "entered_at": null
-        },
-        "pricing_power": {
-          "value": null,
-          "basis": "",
-          "evidence_url": "",
-          "entered_at": null
-        },
-        "theme_bottleneck": {
-          "value": null,
-          "basis": "",
-          "evidence_url": "",
-          "entered_at": null
-        }
-      }
-    },
-    {
-      "ticker": "LLY",
-      "search_ticker": "LLY",
-      "company_en": "Eli Lilly and Company",
-      "company_ko": "Eli Lilly and Company",
-      "market": "US",
-      "auto_selected": true,
-      "rs_score": 83.5,
-      "rank": 4,
-      "selected_at": "2026-12-09",
+      "selected_at": "2026-12-10",
       "conditions": {
         "capacity_gap": {
           "value": null,
@@ -162,9 +125,46 @@
       "company_ko": "Gilead Sciences",
       "market": "US",
       "auto_selected": true,
-      "rs_score": 83.0,
+      "rs_score": 82.1,
+      "rank": 4,
+      "selected_at": "2026-12-10",
+      "conditions": {
+        "capacity_gap": {
+          "value": null,
+          "basis": "",
+          "evidence_url": "",
+          "entered_at": null
+        },
+        "supply_locked": {
+          "value": null,
+          "basis": "",
+          "evidence_url": "",
+          "entered_at": null
+        },
+        "pricing_power": {
+          "value": null,
+          "basis": "",
+          "evidence_url": "",
+          "entered_at": null
+        },
+        "theme_bottleneck": {
+          "value": null,
+          "basis": "",
+          "evidence_url": "",
+          "entered_at": null
+        }
+      }
+    },
+    {
+      "ticker": "LLY",
+      "search_ticker": "LLY",
+      "company_en": "Eli Lilly and Company",
+      "company_ko": "Eli Lilly and Company",
+      "market": "US",
+      "auto_selected": true,
+      "rs_score": 81.3,
       "rank": 5,
-      "selected_at": "2026-12-09",
+      "selected_at": "2026-12-10",
       "conditions": {
         "capacity_gap": {
           "value": null,
@@ -199,9 +199,9 @@
       "company_ko": "삼성E&A",
       "market": "KR",
       "auto_selected": true,
-      "rs_score": 93.9,
+      "rs_score": 94.2,
       "rank": 1,
-      "selected_at": "2026-12-09",
+      "selected_at": "2026-12-10",
       "conditions": {
         "capacity_gap": {
           "value": null,
@@ -236,9 +236,9 @@
       "company_ko": "한진칼",
       "market": "KR",
       "auto_selected": true,
-      "rs_score": 92.2,
+      "rs_score": 92.5,
       "rank": 2,
-      "selected_at": "2026-12-09",
+      "selected_at": "2026-12-10",
       "conditions": {
         "capacity_gap": {
           "value": null,
@@ -273,9 +273,9 @@
       "company_ko": "가온전선",
       "market": "KR",
       "auto_selected": true,
-      "rs_score": 86.1,
+      "rs_score": 85.0,
       "rank": 3,
-      "selected_at": "2026-12-09",
+      "selected_at": "2026-12-10",
       "conditions": {
         "capacity_gap": {
           "value": null,
@@ -310,9 +310,9 @@
       "company_ko": "삼성에스디에스",
       "market": "KR",
       "auto_selected": true,
-      "rs_score": 71.3,
+      "rs_score": 72.5,
       "rank": 4,
-      "selected_at": "2026-12-09",
+      "selected_at": "2026-12-10",
       "conditions": {
         "capacity_gap": {
           "value": null,
@@ -341,15 +341,15 @@
       }
     },
     {
-      "ticker": "068270.KS",
-      "search_ticker": "셀트리온",
-      "company_en": "셀트리온",
-      "company_ko": "셀트리온",
+      "ticker": "011200.KS",
+      "search_ticker": "HMM",
+      "company_en": "HMM",
+      "company_ko": "HMM",
       "market": "KR",
       "auto_selected": true,
-      "rs_score": 70.4,
+      "rs_score": 69.2,
       "rank": 5,
-      "selected_at": "2026-12-09",
+      "selected_at": "2026-12-10",
       "conditions": {
         "capacity_gap": {
           "value": null,
