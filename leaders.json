@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T08:21:21.161264+00:00",
+  "generated_at": "2026-12-14T06:56:37.182456+00:00",
   "config_version": "0.1.0",
   "method": {
     "definition_ko": "벤치마크 대비 초과수익 기반 상대강도(RS) 모멘텀 상위 종목",
@@ -29,14 +29,14 @@
   "markets": {
     "US": {
       "universe_size": 100,
-      "universe_full_size": 945,
+      "universe_full_size": 947,
       "rank_universe_top_by_cap": 100,
-      "passed_filters": 49,
-      "as_of": "2026-12-10",
+      "passed_filters": 46,
+      "as_of": "2026-12-11",
       "benchmark": "SPY",
       "dropped": {
         "history": 5,
-        "dma200": 44,
+        "dma200": 47,
         "turnover": 2,
         "drawdown": 0,
         "nodata": 0
@@ -51,12 +51,12 @@
       "universe_size": 100,
       "universe_full_size": 800,
       "rank_universe_top_by_cap": 100,
-      "passed_filters": 18,
-      "as_of": "2026-12-11",
+      "passed_filters": 20,
+      "as_of": "2026-12-14",
       "benchmark": "^KS11",
       "dropped": {
         "history": 0,
-        "dma200": 78,
+        "dma200": 76,
         "turnover": 4,
         "drawdown": 0,
         "nodata": 0
@@ -77,40 +77,40 @@
         "exchange": "NASDAQ",
         "sector": null,
         "products": null,
-        "market_cap": 360377950000,
-        "price": 439.12,
-        "as_of": "2026-12-10",
-        "avg_turnover_60d": 2707449017,
-        "pct_above_200dma": 47.28,
-        "drawdown_from_52w_high_pct": 6.79,
+        "market_cap": 361051170000,
+        "price": 439.82,
+        "as_of": "2026-12-11",
+        "avg_turnover_60d": 2728401880,
+        "pct_above_200dma": 46.8,
+        "drawdown_from_52w_high_pct": 6.64,
         "components": [
           {
             "period": "r3m",
-            "return_pct": 32.81,
-            "benchmark_pct": -7.73,
-            "excess_pct": 40.53,
-            "percentile": 99.0,
+            "return_pct": 17.62,
+            "benchmark_pct": -7.08,
+            "excess_pct": 24.69,
+            "percentile": 85.9,
             "weight": 0.4
           },
           {
             "period": "r6m",
-            "return_pct": 57.09,
-            "benchmark_pct": -4.16,
-            "excess_pct": 61.25,
-            "percentile": 99.0,
+            "return_pct": 57.29,
+            "benchmark_pct": -4.43,
+            "excess_pct": 61.73,
+            "percentile": 98.9,
             "weight": 0.3
           },
           {
             "period": "r12m",
-            "return_pct": 125.19,
-            "benchmark_pct": 4.11,
-            "excess_pct": 121.08,
-            "percentile": 99.0,
+            "return_pct": 127.93,
+            "benchmark_pct": 3.68,
+            "excess_pct": 124.25,
+            "percentile": 98.9,
             "weight": 0.3
           }
         ],
-        "rs_score": 99.0,
-        "rs_excess_sum_pct": 70.91,
+        "rs_score": 93.7,
+        "rs_excess_sum_pct": 65.67,
         "rank": 1
       },
       {
@@ -119,125 +119,41 @@
         "exchange": "NASDAQ",
         "sector": null,
         "products": null,
-        "market_cap": 255137131603,
-        "price": 471.67,
-        "as_of": "2026-12-10",
-        "avg_turnover_60d": 1255159900,
-        "pct_above_200dma": 22.26,
-        "drawdown_from_52w_high_pct": 2.82,
+        "market_cap": 255375132659,
+        "price": 472.32,
+        "as_of": "2026-12-11",
+        "avg_turnover_60d": 1250246195,
+        "pct_above_200dma": 22.27,
+        "drawdown_from_52w_high_pct": 2.68,
         "components": [
           {
             "period": "r3m",
-            "return_pct": 25.72,
-            "benchmark_pct": -7.73,
-            "excess_pct": 33.44,
-            "percentile": 94.9,
+            "return_pct": 24.52,
+            "benchmark_pct": -7.08,
+            "excess_pct": 31.6,
+            "percentile": 98.9,
             "weight": 0.4
           },
           {
             "period": "r6m",
-            "return_pct": 34.77,
-            "benchmark_pct": -4.16,
-            "excess_pct": 38.93,
-            "percentile": 82.7,
+            "return_pct": 34.52,
+            "benchmark_pct": -4.43,
+            "excess_pct": 38.96,
+            "percentile": 83.7,
             "weight": 0.3
           },
           {
             "period": "r12m",
-            "return_pct": 54.25,
-            "benchmark_pct": 4.11,
-            "excess_pct": 50.14,
-            "percentile": 94.9,
+            "return_pct": 53.71,
+            "benchmark_pct": 3.68,
+            "excess_pct": 50.03,
+            "percentile": 92.4,
             "weight": 0.3
           }
         ],
-        "rs_score": 91.2,
-        "rs_excess_sum_pct": 40.1,
+        "rs_score": 92.4,
+        "rs_excess_sum_pct": 39.33,
         "rank": 2
-      },
-      {
-        "symbol": "GILD",
-        "name": "Gilead Sciences, Inc. Common Stock",
-        "exchange": "NASDAQ",
-        "sector": null,
-        "products": null,
-        "market_cap": 210088554439,
-        "price": 169.39,
-        "as_of": "2026-12-10",
-        "avg_turnover_60d": 1050186395,
-        "pct_above_200dma": 18.58,
-        "drawdown_from_52w_high_pct": 4.99,
-        "components": [
-          {
-            "period": "r3m",
-            "return_pct": 18.52,
-            "benchmark_pct": -7.73,
-            "excess_pct": 26.25,
-            "percentile": 84.7,
-            "weight": 0.4
-          },
-          {
-            "period": "r6m",
-            "return_pct": 36.22,
-            "benchmark_pct": -4.16,
-            "excess_pct": 40.38,
-            "percentile": 88.8,
-            "weight": 0.3
-          },
-          {
-            "period": "r12m",
-            "return_pct": 45.42,
-            "benchmark_pct": 4.11,
-            "excess_pct": 41.32,
-            "percentile": 82.7,
-            "weight": 0.3
-          }
-        ],
-        "rs_score": 85.3,
-        "rs_excess_sum_pct": 35.01,
-        "rank": 3
-      },
-      {
-        "symbol": "CRWD",
-        "name": "CrowdStrike Holdings, Inc. Class A Common Stock",
-        "exchange": "NASDAQ",
-        "sector": null,
-        "products": null,
-        "market_cap": 241901615409,
-        "price": 234.57,
-        "as_of": "2026-12-10",
-        "avg_turnover_60d": 2594262800,
-        "pct_above_200dma": 26.73,
-        "drawdown_from_52w_high_pct": 15.88,
-        "components": [
-          {
-            "period": "r3m",
-            "return_pct": 13.46,
-            "benchmark_pct": -7.73,
-            "excess_pct": 21.19,
-            "percentile": 68.4,
-            "weight": 0.4
-          },
-          {
-            "period": "r6m",
-            "return_pct": 35.68,
-            "benchmark_pct": -4.16,
-            "excess_pct": 39.84,
-            "percentile": 86.7,
-            "weight": 0.3
-          },
-          {
-            "period": "r12m",
-            "return_pct": 81.14,
-            "benchmark_pct": 4.11,
-            "excess_pct": 77.04,
-            "percentile": 96.9,
-            "weight": 0.3
-          }
-        ],
-        "rs_score": 82.4,
-        "rs_excess_sum_pct": 43.54,
-        "rank": 4
       },
       {
         "symbol": "LLY",
@@ -245,252 +161,336 @@
         "exchange": "NYSE",
         "sector": null,
         "products": null,
-        "market_cap": 1288613728563,
-        "price": 1369.98,
-        "as_of": "2026-12-10",
-        "avg_turnover_60d": 3657759088,
-        "pct_above_200dma": 20.27,
-        "drawdown_from_52w_high_pct": 5.09,
+        "market_cap": 1292809451401,
+        "price": 1374.86,
+        "as_of": "2026-12-11",
+        "avg_turnover_60d": 3687768150,
+        "pct_above_200dma": 20.51,
+        "drawdown_from_52w_high_pct": 4.76,
         "components": [
           {
             "period": "r3m",
-            "return_pct": 22.94,
-            "benchmark_pct": -7.73,
-            "excess_pct": 30.67,
-            "percentile": 90.8,
+            "return_pct": 20.93,
+            "benchmark_pct": -7.08,
+            "excess_pct": 28.01,
+            "percentile": 92.4,
             "weight": 0.4
           },
           {
             "period": "r6m",
-            "return_pct": 18.32,
-            "benchmark_pct": -4.16,
-            "excess_pct": 22.48,
-            "percentile": 64.3,
+            "return_pct": 21.67,
+            "benchmark_pct": -4.43,
+            "excess_pct": 26.1,
+            "percentile": 70.7,
             "weight": 0.3
           },
           {
             "period": "r12m",
-            "return_pct": 40.32,
-            "benchmark_pct": 4.11,
-            "excess_pct": 36.22,
-            "percentile": 78.6,
+            "return_pct": 39.2,
+            "benchmark_pct": 3.68,
+            "excess_pct": 35.52,
+            "percentile": 81.5,
             "weight": 0.3
           }
         ],
-        "rs_score": 79.2,
-        "rs_excess_sum_pct": 29.87,
+        "rs_score": 82.6,
+        "rs_excess_sum_pct": 29.69,
+        "rank": 3
+      },
+      {
+        "symbol": "GILD",
+        "name": "Gilead Sciences, Inc. Common Stock",
+        "exchange": "NASDAQ",
+        "sector": null,
+        "products": null,
+        "market_cap": 206156681033,
+        "price": 166.23,
+        "as_of": "2026-12-11",
+        "avg_turnover_60d": 1048499416,
+        "pct_above_200dma": 16.27,
+        "drawdown_from_52w_high_pct": 6.76,
+        "components": [
+          {
+            "period": "r3m",
+            "return_pct": 14.18,
+            "benchmark_pct": -7.08,
+            "excess_pct": 21.25,
+            "percentile": 77.2,
+            "weight": 0.4
+          },
+          {
+            "period": "r6m",
+            "return_pct": 33.98,
+            "benchmark_pct": -4.43,
+            "excess_pct": 38.41,
+            "percentile": 81.5,
+            "weight": 0.3
+          },
+          {
+            "period": "r12m",
+            "return_pct": 40.38,
+            "benchmark_pct": 3.68,
+            "excess_pct": 36.7,
+            "percentile": 83.7,
+            "weight": 0.3
+          }
+        ],
+        "rs_score": 80.4,
+        "rs_excess_sum_pct": 31.03,
+        "rank": 4
+      },
+      {
+        "symbol": "V",
+        "name": "Visa Inc.",
+        "exchange": "NYSE",
+        "sector": null,
+        "products": null,
+        "market_cap": 773915907385,
+        "price": 429.4,
+        "as_of": "2026-12-11",
+        "avg_turnover_60d": 2702273517,
+        "pct_above_200dma": 20.72,
+        "drawdown_from_52w_high_pct": 2.35,
+        "components": [
+          {
+            "period": "r3m",
+            "return_pct": 14.63,
+            "benchmark_pct": -7.08,
+            "excess_pct": 21.71,
+            "percentile": 79.3,
+            "weight": 0.4
+          },
+          {
+            "period": "r6m",
+            "return_pct": 33.69,
+            "benchmark_pct": -4.43,
+            "excess_pct": 38.12,
+            "percentile": 79.3,
+            "weight": 0.3
+          },
+          {
+            "period": "r12m",
+            "return_pct": 32.86,
+            "benchmark_pct": 3.68,
+            "excess_pct": 29.18,
+            "percentile": 68.5,
+            "weight": 0.3
+          }
+        ],
+        "rs_score": 76.1,
+        "rs_excess_sum_pct": 28.87,
         "rank": 5
       }
     ],
     "KR": [
       {
-        "symbol": "028050.KS",
-        "name": "삼성E&A",
-        "exchange": "KOSPI",
-        "sector": "건축기술, 엔지니어링 및 관련 기술 서비스업",
-        "products": "산업설비,건물,구축물,토목시설의 설계,시공,공사감리",
-        "market_cap": 12661600000000,
-        "price": 65000.0,
-        "as_of": "2026-12-11",
-        "avg_turnover_60d": 150211269008,
-        "pct_above_200dma": 32.36,
-        "drawdown_from_52w_high_pct": 5.52,
-        "components": [
-          {
-            "period": "r3m",
-            "return_pct": 27.95,
-            "benchmark_pct": -28.18,
-            "excess_pct": 56.14,
-            "percentile": 97.2,
-            "weight": 0.4
-          },
-          {
-            "period": "r6m",
-            "return_pct": 37.42,
-            "benchmark_pct": -34.49,
-            "excess_pct": 71.91,
-            "percentile": 86.1,
-            "weight": 0.3
-          },
-          {
-            "period": "r12m",
-            "return_pct": 163.43,
-            "benchmark_pct": 29.18,
-            "excess_pct": 134.25,
-            "percentile": 91.7,
-            "weight": 0.3
-          }
-        ],
-        "rs_score": 92.2,
-        "rs_excess_sum_pct": 84.3,
-        "rank": 1
-      },
-      {
         "symbol": "180640.KS",
         "name": "한진칼",
         "exchange": "KOSPI",
-        "sector": "기타 금융업",
-        "products": "지주사업, 경영자문 및 컨설팅",
-        "market_cap": 12157400000000,
-        "price": 182800.0,
-        "as_of": "2026-12-11",
-        "avg_turnover_60d": 70426764637,
-        "pct_above_200dma": 33.73,
-        "drawdown_from_52w_high_pct": 33.65,
+        "sector": null,
+        "products": null,
+        "market_cap": 11910400000000,
+        "price": 178400.0,
+        "as_of": "2026-12-14",
+        "avg_turnover_60d": 71141147643,
+        "pct_above_200dma": 30.37,
+        "drawdown_from_52w_high_pct": 35.25,
         "components": [
           {
             "period": "r3m",
-            "return_pct": 27.39,
-            "benchmark_pct": -28.18,
-            "excess_pct": 55.57,
-            "percentile": 91.7,
+            "return_pct": 30.31,
+            "benchmark_pct": -27.05,
+            "excess_pct": 57.36,
+            "percentile": 97.5,
             "weight": 0.4
           },
           {
             "period": "r6m",
-            "return_pct": 58.13,
-            "benchmark_pct": -34.49,
-            "excess_pct": 92.62,
-            "percentile": 97.2,
+            "return_pct": 50.68,
+            "benchmark_pct": -33.91,
+            "excess_pct": 84.59,
+            "percentile": 97.5,
             "weight": 0.3
           },
           {
             "period": "r12m",
-            "return_pct": 80.12,
-            "benchmark_pct": 29.18,
-            "excess_pct": 50.94,
-            "percentile": 80.6,
+            "return_pct": 73.07,
+            "benchmark_pct": 28.44,
+            "excess_pct": 44.62,
+            "percentile": 82.5,
             "weight": 0.3
           }
         ],
-        "rs_score": 90.0,
-        "rs_excess_sum_pct": 65.3,
+        "rs_score": 93.0,
+        "rs_excess_sum_pct": 61.71,
+        "rank": 1
+      },
+      {
+        "symbol": "028050.KS",
+        "name": "삼성E&A",
+        "exchange": "KOSPI",
+        "sector": null,
+        "products": null,
+        "market_cap": 12700800000000,
+        "price": 64800.0,
+        "as_of": "2026-12-14",
+        "avg_turnover_60d": 150779342374,
+        "pct_above_200dma": 31.56,
+        "drawdown_from_52w_high_pct": 5.81,
+        "components": [
+          {
+            "period": "r3m",
+            "return_pct": 28.57,
+            "benchmark_pct": -27.05,
+            "excess_pct": 55.62,
+            "percentile": 92.5,
+            "weight": 0.4
+          },
+          {
+            "period": "r6m",
+            "return_pct": 42.26,
+            "benchmark_pct": -33.91,
+            "excess_pct": 76.17,
+            "percentile": 92.5,
+            "weight": 0.3
+          },
+          {
+            "period": "r12m",
+            "return_pct": 161.08,
+            "benchmark_pct": 28.44,
+            "excess_pct": 132.64,
+            "percentile": 92.5,
+            "weight": 0.3
+          }
+        ],
+        "rs_score": 92.5,
+        "rs_excess_sum_pct": 84.89,
         "rank": 2
-      },
-      {
-        "symbol": "018260.KS",
-        "name": "삼성에스디에스",
-        "exchange": "KOSPI",
-        "sector": "컴퓨터 프로그래밍, 시스템 통합 및 관리업",
-        "products": "IT서비스, 물류BPO",
-        "market_cap": 21201500000000,
-        "price": 277000.0,
-        "as_of": "2026-12-11",
-        "avg_turnover_60d": 67991558225,
-        "pct_above_200dma": 35.75,
-        "drawdown_from_52w_high_pct": 23.48,
-        "components": [
-          {
-            "period": "r3m",
-            "return_pct": 23.39,
-            "benchmark_pct": -28.18,
-            "excess_pct": 51.57,
-            "percentile": 75.0,
-            "weight": 0.4
-          },
-          {
-            "period": "r6m",
-            "return_pct": 23.11,
-            "benchmark_pct": -34.49,
-            "excess_pct": 57.6,
-            "percentile": 63.9,
-            "weight": 0.3
-          },
-          {
-            "period": "r12m",
-            "return_pct": 66.34,
-            "benchmark_pct": 29.18,
-            "excess_pct": 37.16,
-            "percentile": 75.0,
-            "weight": 0.3
-          }
-        ],
-        "rs_score": 71.7,
-        "rs_excess_sum_pct": 49.06,
-        "rank": 3
-      },
-      {
-        "symbol": "000500.KS",
-        "name": "가온전선",
-        "exchange": "KOSPI",
-        "sector": "절연선 및 케이블 제조업",
-        "products": "전력선,통신케이블 제조,도매,수출입",
-        "market_cap": 7146600000000,
-        "price": 239000.0,
-        "as_of": "2026-12-11",
-        "avg_turnover_60d": 48879223327,
-        "pct_above_200dma": 30.87,
-        "drawdown_from_52w_high_pct": 27.36,
-        "components": [
-          {
-            "period": "r3m",
-            "return_pct": -9.98,
-            "benchmark_pct": -28.18,
-            "excess_pct": 18.2,
-            "percentile": 13.9,
-            "weight": 0.4
-          },
-          {
-            "period": "r6m",
-            "return_pct": 37.44,
-            "benchmark_pct": -34.49,
-            "excess_pct": 71.94,
-            "percentile": 91.7,
-            "weight": 0.3
-          },
-          {
-            "period": "r12m",
-            "return_pct": 493.87,
-            "benchmark_pct": 29.18,
-            "excess_pct": 464.69,
-            "percentile": 97.2,
-            "weight": 0.3
-          }
-        ],
-        "rs_score": 62.2,
-        "rs_excess_sum_pct": 168.27,
-        "rank": 4
       },
       {
         "symbol": "068270.KS",
         "name": "셀트리온",
         "exchange": "KOSPI",
-        "sector": "기초 의약물질 제조업",
-        "products": "램시마, 트룩시마, 허쥬마",
-        "market_cap": 50372000000000,
-        "price": 217500.0,
-        "as_of": "2026-12-11",
-        "avg_turnover_60d": 105008355418,
-        "pct_above_200dma": 13.99,
-        "drawdown_from_52w_high_pct": 8.1,
+        "sector": null,
+        "products": null,
+        "market_cap": 52577300000000,
+        "price": 226500.0,
+        "as_of": "2026-12-14",
+        "avg_turnover_60d": 106493383893,
+        "pct_above_200dma": 18.71,
+        "drawdown_from_52w_high_pct": 4.3,
         "components": [
           {
             "period": "r3m",
-            "return_pct": 18.79,
-            "benchmark_pct": -28.18,
-            "excess_pct": 46.97,
-            "percentile": 69.4,
+            "return_pct": 25.28,
+            "benchmark_pct": -27.05,
+            "excess_pct": 52.33,
+            "percentile": 77.5,
             "weight": 0.4
           },
           {
             "period": "r6m",
-            "return_pct": 30.01,
-            "benchmark_pct": -34.49,
-            "excess_pct": 64.5,
-            "percentile": 80.6,
+            "return_pct": 36.28,
+            "benchmark_pct": -33.91,
+            "excess_pct": 70.19,
+            "percentile": 87.5,
             "weight": 0.3
           },
           {
             "period": "r12m",
-            "return_pct": 23.43,
-            "benchmark_pct": 29.18,
-            "excess_pct": -5.75,
-            "percentile": 25.0,
+            "return_pct": 29.65,
+            "benchmark_pct": 28.44,
+            "excess_pct": 1.21,
+            "percentile": 52.5,
             "weight": 0.3
           }
         ],
-        "rs_score": 59.4,
-        "rs_excess_sum_pct": 36.41,
+        "rs_score": 73.0,
+        "rs_excess_sum_pct": 42.35,
+        "rank": 3
+      },
+      {
+        "symbol": "018260.KS",
+        "name": "삼성에스디에스",
+        "exchange": "KOSPI",
+        "sector": null,
+        "products": null,
+        "market_cap": 21511000000000,
+        "price": 278000.0,
+        "as_of": "2026-12-14",
+        "avg_turnover_60d": 69507294008,
+        "pct_above_200dma": 35.89,
+        "drawdown_from_52w_high_pct": 23.2,
+        "components": [
+          {
+            "period": "r3m",
+            "return_pct": 22.47,
+            "benchmark_pct": -27.05,
+            "excess_pct": 49.52,
+            "percentile": 72.5,
+            "weight": 0.4
+          },
+          {
+            "period": "r6m",
+            "return_pct": 21.13,
+            "benchmark_pct": -33.91,
+            "excess_pct": 55.04,
+            "percentile": 62.5,
+            "weight": 0.3
+          },
+          {
+            "period": "r12m",
+            "return_pct": 65.86,
+            "benchmark_pct": 28.44,
+            "excess_pct": 37.42,
+            "percentile": 77.5,
+            "weight": 0.3
+          }
+        ],
+        "rs_score": 71.0,
+        "rs_excess_sum_pct": 47.55,
+        "rank": 4
+      },
+      {
+        "symbol": "003490.KS",
+        "name": "대한항공",
+        "exchange": "KOSPI",
+        "sector": null,
+        "products": null,
+        "market_cap": 12114500000000,
+        "price": 32900.0,
+        "as_of": "2026-12-14",
+        "avg_turnover_60d": 78345877957,
+        "pct_above_200dma": 20.71,
+        "drawdown_from_52w_high_pct": 0.0,
+        "components": [
+          {
+            "period": "r3m",
+            "return_pct": 11.34,
+            "benchmark_pct": -27.05,
+            "excess_pct": 38.39,
+            "percentile": 62.5,
+            "weight": 0.4
+          },
+          {
+            "period": "r6m",
+            "return_pct": 32.66,
+            "benchmark_pct": -33.91,
+            "excess_pct": 66.57,
+            "percentile": 77.5,
+            "weight": 0.3
+          },
+          {
+            "period": "r12m",
+            "return_pct": 53.42,
+            "benchmark_pct": 28.44,
+            "excess_pct": 24.97,
+            "percentile": 67.5,
+            "weight": 0.3
+          }
+        ],
+        "rs_score": 68.5,
+        "rs_excess_sum_pct": 42.82,
         "rank": 5
       }
     ]
