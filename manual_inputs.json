@@ -4,7 +4,7 @@
     "manual_scores": "지표 key → { score: -2..2 정수 또는 null, basis: 근거 텍스트, evidence_url: 근거 기사 URL, entered_at: YYYY-MM-DD }",
     "small_wave_candidates": "종목 배열. conditions 의 4개 항목은 true / false / null."
   },
-  "updated_at": "2026-12-20T20:30:00.182168+00:00",
+  "updated_at": "2026-12-21T23:27:22.112806+00:00",
   "manual_scores": {},
   "small_wave_candidates": [
     {
@@ -14,46 +14,9 @@
       "company_ko": "삼성E&A",
       "market": "KR",
       "auto_selected": true,
-      "rs_score": 93.1,
+      "rs_score": 94.0,
       "rank": 1,
-      "selected_at": "2026-12-20",
-      "conditions": {
-        "capacity_gap": {
-          "value": null,
-          "basis": "",
-          "evidence_url": "",
-          "entered_at": null
-        },
-        "supply_locked": {
-          "value": null,
-          "basis": "",
-          "evidence_url": "",
-          "entered_at": null
-        },
-        "pricing_power": {
-          "value": null,
-          "basis": "",
-          "evidence_url": "",
-          "entered_at": null
-        },
-        "theme_bottleneck": {
-          "value": null,
-          "basis": "",
-          "evidence_url": "",
-          "entered_at": null
-        }
-      }
-    },
-    {
-      "ticker": "180640.KS",
-      "search_ticker": "한진칼",
-      "company_en": "한진칼",
-      "company_ko": "한진칼",
-      "market": "KR",
-      "auto_selected": true,
-      "rs_score": 80.0,
-      "rank": 2,
-      "selected_at": "2026-12-20",
+      "selected_at": "2026-12-21",
       "conditions": {
         "capacity_gap": {
           "value": null,
@@ -88,9 +51,46 @@
       "company_ko": "삼성에스디에스",
       "market": "KR",
       "auto_selected": true,
-      "rs_score": 76.9,
+      "rs_score": 84.5,
+      "rank": 2,
+      "selected_at": "2026-12-21",
+      "conditions": {
+        "capacity_gap": {
+          "value": null,
+          "basis": "",
+          "evidence_url": "",
+          "entered_at": null
+        },
+        "supply_locked": {
+          "value": null,
+          "basis": "",
+          "evidence_url": "",
+          "entered_at": null
+        },
+        "pricing_power": {
+          "value": null,
+          "basis": "",
+          "evidence_url": "",
+          "entered_at": null
+        },
+        "theme_bottleneck": {
+          "value": null,
+          "basis": "",
+          "evidence_url": "",
+          "entered_at": null
+        }
+      }
+    },
+    {
+      "ticker": "180640.KS",
+      "search_ticker": "한진칼",
+      "company_en": "한진칼",
+      "company_ko": "한진칼",
+      "market": "KR",
+      "auto_selected": true,
+      "rs_score": 77.0,
       "rank": 3,
-      "selected_at": "2026-12-20",
+      "selected_at": "2026-12-21",
       "conditions": {
         "capacity_gap": {
           "value": null,
@@ -125,9 +125,9 @@
       "company_ko": "LG씨엔에스",
       "market": "KR",
       "auto_selected": true,
-      "rs_score": 68.1,
+      "rs_score": 75.0,
       "rank": 4,
-      "selected_at": "2026-12-20",
+      "selected_at": "2026-12-21",
       "conditions": {
         "capacity_gap": {
           "value": null,
@@ -156,15 +156,15 @@
       }
     },
     {
-      "ticker": "000500.KS",
-      "search_ticker": "가온전선",
-      "company_en": "가온전선",
-      "company_ko": "가온전선",
+      "ticker": "307950.KS",
+      "search_ticker": "현대오토에버",
+      "company_en": "현대오토에버",
+      "company_ko": "현대오토에버",
       "market": "KR",
       "auto_selected": true,
-      "rs_score": 65.6,
+      "rs_score": 55.5,
       "rank": 5,
-      "selected_at": "2026-12-20",
+      "selected_at": "2026-12-21",
       "conditions": {
         "capacity_gap": {
           "value": null,

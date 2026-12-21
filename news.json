@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:36:30.865773+00:00",
+  "generated_at": "2026-12-21T23:34:11.893158+00:00",
   "complete": true,
   "meta": {
     "provider_priority": [
@@ -100,7 +100,7 @@
       "relevance_terms": [],
       "dropped_irrelevant": 0,
       "status_reason": null,
-      "found_count": 64,
+      "found_count": 72,
       "returned_count": 5,
       "keywords": [
         "US CPI inflation report",
@@ -140,8 +140,22 @@
         "google_news_rss"
       ],
       "errors": [],
-      "fetched_at": "2026-12-20T20:30:02.779765+00:00",
+      "fetched_at": "2026-12-21T23:27:24.594137+00:00",
       "articles": [
+        {
+          "title": "한은 \"내년 美물가 오름세 둔화…연준 목표치 상당기간 웃돌 것\"",
+          "source": "연합뉴스",
+          "publisher_domain": "yna.co.kr",
+          "published_at": "2026-12-21T18:49:02+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40VUNNaDI2X0ZtZkVkTW5iT2pQYlNfdlE4dXg3VDVuckE3bG93MEI5aXZ6UnRBNk5Ed2JLbXNMT1hsdEk0UzVwTDIzUGU1cmRBbWw5VFpqWmR2TUnSAWBBVV95cUxNT1FmWHAwWWxBUm9zNW56akJNbnB3VFdmNzFMYjZvd2lQTWw5QUZBNzd6dUZnUUUtQk54dlBDQzh6Q29JRGEtMnYwXzlvYWZLdkZwWWRITDFRNzZFOGtFQi0?oc=5",
+          "url_is_google_redirect": true,
+          "snippet": "",
+          "provider": "google_news_rss",
+          "query": "근원 물가 둔화",
+          "feed": "ko",
+          "importance_score": 79.3,
+          "importance_basis": "매체티어 1.00(yna.co.kr)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.97(0.2일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 79.3/100"
+        },
         {
           "title": "US inflation remains high, but lower gasoline prices offer some relief",
           "source": "Reuters",
@@ -153,12 +167,12 @@
           "provider": "google_news_rss",
           "query": "US CPI inflation report",
           "feed": "en",
-          "importance_score": 60.8,
-          "importance_basis": "매체티어 1.00(reuters.com)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.23(10.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 60.8/100"
+          "importance_score": 60.0,
+          "importance_basis": "매체티어 1.00(reuters.com)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.20(11.6일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 60.0/100"
         },
         {
           "title": "US Inflation Cools as Energy Costs Dip",
-          "source": "Bloomberg",
+          "source": "Bloomberg.com",
           "publisher_domain": "bloomberg.com",
           "published_at": "2026-12-10T08:00:00+00:00",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZkRFeDVNRmNFb3J2RER0dmp2RlVOUGM3QVhFdVAwTzFveFpMRG1DSEpscW9aZGJ6OE1KZUJCSnFfdlZYYWR5ME9RZm5CeG96NnB1T1NpQzFIcjNtTERkdkMyczNZTUNQdHk2WWh6dDBxb0NDa2F4LVRMbGNCSUNyQnBHQjMzOS1BZm1RTHZMaEtNSHpIWUE?oc=5",
@@ -167,8 +181,22 @@
           "provider": "google_news_rss",
           "query": "US CPI inflation report",
           "feed": "en",
-          "importance_score": 60.8,
-          "importance_basis": "매체티어 1.00(bloomberg.com)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.23(10.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 60.8/100"
+          "importance_score": 60.0,
+          "importance_basis": "매체티어 1.00(bloomberg.com)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.20(11.6일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 60.0/100"
+        },
+        {
+          "title": "VIEW Soft inflation report does little to reduce inflation concerns",
+          "source": "Reuters",
+          "publisher_domain": "reuters.com",
+          "published_at": "2026-12-10T08:00:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcS1peW93emF5NlBsc2kxbTdOZWQ2djVnSlZpcHZ1QzJuZUNxcVNkQUFKUTR4bWpSS0p1bW9VdlNOc0RSelZhTUdwd2ZiSWVaQlhaeG1xN2xBTlZLaURWSW5JMnFFcTUxN1RxcTBwRjRDQndhbk9nd1pVMjdRbWIwWk5qMi1pX2FEMmhrT09GOWdDS0haellWcUc5SFpleC1PbEVVOVBZZFBuekRZNmhMbg?oc=5",
+          "url_is_google_redirect": true,
+          "snippet": "",
+          "provider": "google_news_rss",
+          "query": "US CPI inflation report",
+          "feed": "en",
+          "importance_score": 60.0,
+          "importance_basis": "매체티어 1.00(reuters.com)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.20(11.6일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 60.0/100"
         },
         {
           "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
@@ -181,36 +209,8 @@
           "provider": "google_news_rss",
           "query": "US CPI inflation report",
           "feed": "en",
-          "importance_score": 59.6,
-          "importance_basis": "매체티어 0.80(cnbc.com)×0.40 + 키워드적중 3개→0.90×0.25 + 최신성 0.20(11.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 59.6/100"
-        },
-        {
-          "title": "Inflation Eases Slightly",
-          "source": "The New York Times",
-          "publisher_domain": "nytimes.com",
-          "published_at": "2026-12-13T08:00:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLU5ubDR3ZUpVYWduQTlwMHJ0UHhMWXBxcUhVUVpKM1lLSkt6Ykxpa2hWN3dzMDVRMldVcVQzZHduMGhXdF9nWk5FSjRXN0txVmhBYTFoOGlDVlVRTDV2LW03T0V6SEUxUFp1ZkF3YkhzMWItRHVZWExMZUZGY190NHBiNVI?oc=5",
-          "url_is_google_redirect": true,
-          "snippet": "",
-          "provider": "google_news_rss",
-          "query": "US CPI inflation report",
-          "feed": "en",
-          "importance_score": 56.3,
-          "importance_basis": "매체티어 1.00(nytimes.com)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.35(7.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 56.3/100"
-        },
-        {
-          "title": "The 2027 inflation reacceleration risk",
-          "source": "Axios",
-          "publisher_domain": "axios.com",
-          "published_at": "2026-12-17T17:14:19+00:00",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4dmpqVVAyTlFrUVdJaXpKcjJ5cnRRY1NYOE0zUmdlR3VGeGxQWGY3STk2cFlHYzBDTzZlMElVMGlyNTZWc1N5UkxIZUNXSzVTbzdCYzRRRS1BNHQ0aDZxeW9fZDNaUXQ1ZkxIS0UwX3NzVlBBdnVZVy1aeWdmQQ?oc=5",
-          "url_is_google_redirect": true,
-          "snippet": "",
-          "provider": "google_news_rss",
-          "query": "inflation reacceleration",
-          "feed": "en",
-          "importance_score": 55.2,
-          "importance_basis": "매체티어 0.60(axios.com)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.65(3.1일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 55.2/100"
+          "importance_score": 58.8,
+          "importance_basis": "매체티어 0.80(cnbc.com)×0.40 + 키워드적중 3개→0.90×0.25 + 최신성 0.17(12.6일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 58.8/100"
         }
       ]
     },
@@ -220,7 +220,7 @@
       "relevance_terms": [],
       "dropped_irrelevant": 0,
       "status_reason": null,
-      "found_count": 70,
+      "found_count": 62,
       "returned_count": 5,
       "keywords": [
         "US unemployment rate jobs report",
@@ -260,8 +260,22 @@
         "google_news_rss"
       ],
       "errors": [],
-      "fetched_at": "2026-12-20T20:30:18.482960+00:00",
+      "fetched_at": "2026-12-21T23:27:40.844592+00:00",
       "articles": [
+        {
+          "title": "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike",
+          "source": "Reuters",
+          "publisher_domain": "reuters.com",
+          "published_at": "2026-12-07T08:00:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc21jcWhvVTFPWW1Gc0NZbzd0UGQ2c0RLNndJc2VIZ0F5UDI0THIweVVkLXhnTzZaWHktRUEtcjlCdFRpZ0I1ZGV4YU9TWmZOM3BfX185S1R0S1VkVnhRUTBvVFpWeDdzb3FJWUlQVFNnd0liYVBGQ05SaUF4d3RkTDVkSm15cHY2MXZydVdwSlNzT3VIWkwza3NkM1NqWG1PSXpDZEJwT1NiT0RiaEJWR005MDJPQUJsWWIwVmpQa2VSUQ?oc=5",
+          "url_is_google_redirect": true,
+          "snippet": "",
+          "provider": "google_news_rss",
+          "query": "nonfarm payrolls labor market",
+          "feed": "en",
+          "importance_score": 68.3,
+          "importance_basis": "매체티어 1.00(reuters.com)×0.40 + 키워드적중 6개→1.00×0.25 + 최신성 0.13(14.6일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 68.3/100"
+        },
         {
           "title": "US suffers surprise job losses in November, but labor market not unraveling",
           "source": "Reuters",
@@ -273,50 +287,8 @@
           "provider": "google_news_rss",
           "query": "US unemployment rate jobs report",
           "feed": "en",
-          "importance_score": 68.4,
-          "importance_basis": "매체티어 1.00(reuters.com)×0.40 + 키워드적중 3개→0.90×0.25 + 최신성 0.10(16.5일 경과)×0.25 + 동일사안 보도 2건→0.34×0.10 = 68.4/100"
-        },
-        {
-          "title": "Cyberattacks cloud decline in US weekly jobless claims back to more than 57-year lows",
-          "source": "Reuters",
-          "publisher_domain": "reuters.com",
-          "published_at": "2026-12-17T19:22:07+00:00",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc0ZKVTNqcjZhVzM4aTJTQS1LaXhFSjVJZTZsWVQ1Y3BoUVd4TXBRTE13YTg4eFVZMW5hajlpZnhBaTZ0dExzY1NVRXB3VEdRc0Z5SmRBOGhNNFRqVFZjLWptR1lRR25qNVN1UVFNc3gxX3VqZG1mc09LMGlVNGRsVFlyTUJMNFZPajdDRm9aUGNtWVBKU2NxMUhBOG45QQ?oc=5",
-          "url_is_google_redirect": true,
-          "snippet": "",
-          "provider": "google_news_rss",
-          "query": "US unemployment rate jobs report",
-          "feed": "en",
-          "importance_score": 63.9,
-          "importance_basis": "매체티어 1.00(reuters.com)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.66(3.0일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 63.9/100"
-        },
-        {
-          "title": "US weekly jobless claims lowest in more than 57 years",
-          "source": "Reuters",
-          "publisher_domain": "reuters.com",
-          "published_at": "2026-12-17T13:46:43+00:00",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSXNUUWtWVVpKYmtsVmlGRklJbVVVQzV3Qm04a3hEX2xYUnBHV09ud0drTGJrcXpuWGhjXzY2bEpRbExNUHJBQ3hLSXdOX3FtLVRiNTNVdzNzcnlRczJCMUJiaUctMExQRHMtdFRuMVBhZGN4OXJuY3F3QVFxZm1Sc0lQMGRMRHozXzFpVFAtLVJ2VE90RHMxSmRpZw?oc=5",
-          "url_is_google_redirect": true,
-          "snippet": "",
-          "provider": "google_news_rss",
-          "query": "US unemployment rate jobs report",
-          "feed": "en",
-          "importance_score": 63.4,
-          "importance_basis": "매체티어 1.00(reuters.com)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.63(3.3일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 63.4/100"
-        },
-        {
-          "title": "US Jobless Claims Drop to 1960s Levels Amid Cyberattacks",
-          "source": "Bloomberg.com",
-          "publisher_domain": "bloomberg.com",
-          "published_at": "2026-12-17T14:09:21+00:00",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVktBYzY4VXI2c0pMMkR1NUE1VllRc3Q4dEFnckFwRGJwNC1GdlY5SG50TDRkVlUzVWxLMV8teUJLWTNwbzlVai1wbWRTMlNnWlpxQVZ4SWVhNU5NUmRyMXVJRXU5MmhBR2hUZEFYemk2VllYSG1HS2QtNDd5T1dtVlpoaDVJYm9hMjlwT0FPM25zSWw1V21uRWtWdUp5THNHQ3F3amgyY3lwcTE3YXRWVkxKaGhZdw?oc=5",
-          "url_is_google_redirect": true,
-          "snippet": "",
-          "provider": "google_news_rss",
-          "query": "US unemployment rate jobs report",
-          "feed": "en",
-          "importance_score": 63.4,
-          "importance_basis": "매체티어 1.00(bloomberg.com)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.64(3.3일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 63.4/100"
+          "importance_score": 64.7,
+          "importance_basis": "매체티어 1.00(reuters.com)×0.40 + 키워드적중 3개→0.90×0.25 + 최신성 0.09(17.6일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 64.7/100"
         },
         {
           "title": "VIEW Soft November jobs report complicates Fed math",
@@ -329,8 +301,36 @@
           "provider": "google_news_rss",
           "query": "nonfarm payrolls labor market",
           "feed": "en",
-          "importance_score": 57.5,
-          "importance_basis": "매체티어 1.00(reuters.com)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.10(16.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 57.5/100"
+          "importance_score": 57.2,
+          "importance_basis": "매체티어 1.00(reuters.com)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.09(17.6일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 57.2/100"
+        },
+        {
+          "title": "'It paints a much weaker picture of the job market.' US jobs take a nasty turn as 6,000 positions vanish across the country — is your paycheck safe?",
+          "source": "Investor Junkie",
+          "publisher_domain": "moneywise.com",
+          "published_at": "2026-12-21T16:08:38+00:00",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONFBTZHpCeDFTT2lHRjVJSWhHTVRMWGZMbzBUcU50dnRBRC1BVTVPWHhkNlRnV0dlT09Pc2diN0kwVzQ1M3ZWNUZWTHNFWEZJUjNVVXoyeFhTLUtVTHNuTTdvMTN5bDhlV0xrYlFyeDJ1MmExM1U0THhzYjJ4VlVKdFJUeGQyalpSenZIYmNJcw?oc=5",
+          "url_is_google_redirect": true,
+          "snippet": "",
+          "provider": "google_news_rss",
+          "query": "US unemployment rate jobs report",
+          "feed": "en",
+          "importance_score": 56.5,
+          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 3개→0.90×0.25 + 최신성 0.96(0.3일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 56.5/100"
+        },
+        {
+          "title": "Florida unemployment rate decreases, jobs increase in November",
+          "source": "AOL.com",
+          "publisher_domain": "aol.com",
+          "published_at": "2026-12-21T16:00:19+00:00",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeTExTVZCM19qTHlnYjdENkJHVFdzaW1HMWttU2E2VHZXdkNtTVduaGdBNUN3cjFjM0xCT0h2c3BlUFAtcmJVUkRQNzk0SDBVaTN1eTBXNzJFVlRXYV9vUXRFSTdSTGNwNnR3LWF5d0hIWUo1dHZvazlGeFBMb2ZPeENyQ2FveTM1Uk5pUg?oc=5",
+          "url_is_google_redirect": true,
+          "snippet": "",
+          "provider": "google_news_rss",
+          "query": "US unemployment rate jobs report",
+          "feed": "en",
+          "importance_score": 56.4,
+          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 3개→0.90×0.25 + 최신성 0.96(0.3일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 56.4/100"
         }
       ]
     },
@@ -340,7 +340,7 @@
       "relevance_terms": [],
       "dropped_irrelevant": 0,
       "status_reason": null,
-      "found_count": 38,
+      "found_count": 40,
       "returned_count": 5,
       "keywords": [
         "Fed rate decision FOMC",
@@ -373,28 +373,28 @@
         {
           "keyword": "FOMC 의사록 파월 발언",
           "feed": "ko",
-          "count": 24
+          "count": 23
         }
       ],
       "providers_used": [
         "google_news_rss"
       ],
       "errors": [],
-      "fetched_at": "2026-12-20T20:30:34.772113+00:00",
+      "fetched_at": "2026-12-21T23:27:56.694953+00:00",
       "articles": [
         {
-          "title": "How the Fed’s Dot Plot Predicts Interest Rates",
-          "source": "Bloomberg",
-          "publisher_domain": "bloomberg.com",
+          "title": "Fed's Warsh signals dot plot's days are numbered",
+          "source": "Reuters",
+          "publisher_domain": "reuters.com",
           "published_at": "2026-12-09T08:00:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYzJNMGI2Tng0WkJiN3hNcERUWmNiWXpsbWpQZ3h0RHFZTUlHeE1PZ1ZacmJ5cjd1VDFOdHo4MkxINEQ4MTlHVVhxaHpyUm9pd3loS3BueG9GcXV2UXhPMXpnTUxOdm04M0o1SkRBX3Zpb1A5LWR5Tm9wbzdMcnZrOFNJVFVwNFVLTFJybjlWaEU0RklvNG8yZlJMcHM0OWQwOHpwVmJTQ0lweHQxMExmLTZxT2tSWk0?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNVJ0Yjl0ZGJwZmdzTkQ0V0pLQ2dTZXpYdzJBWEN2S0xYSGF0V0NHWW9ES1I4N0ZCTk41NEQ4aE1wWldEcWVMMWxya3RaWWNPN2RKN0I5LTUwcDF0T1FORmtTSDJJbkM1UWpXbGozOWV1WkhYTDhrTzFJNkxmMWRTY0pyTUhSUUdrSjRub2xIdkt4aHlKX2RxeTFYZXZBVEE?oc=5",
           "url_is_google_redirect": true,
           "snippet": "",
           "provider": "google_news_rss",
           "query": "Fed rate decision FOMC",
           "feed": "en",
-          "importance_score": 67.6,
-          "importance_basis": "매체티어 1.00(bloomberg.com)×0.40 + 키워드적중 3개→0.90×0.25 + 최신성 0.20(11.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 67.6/100"
+          "importance_score": 66.8,
+          "importance_basis": "매체티어 1.00(reuters.com)×0.40 + 키워드적중 3개→0.90×0.25 + 최신성 0.17(12.6일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 66.8/100"
         },
         {
           "title": "트럼프, 연준 금리결정 앞두고 \"금리 낮춰야…사고방식 잘못돼\"",
@@ -407,50 +407,50 @@
           "provider": "google_news_rss",
           "query": "연준 금리 인하 결정",
           "feed": "ko",
-          "importance_score": 61.3,
-          "importance_basis": "매체티어 1.00(yna.co.kr)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.12(15.5일 경과)×0.25 + 동일사안 보도 2건→0.34×0.10 = 61.3/100"
+          "importance_score": 60.9,
+          "importance_basis": "매체티어 1.00(yna.co.kr)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.10(16.6일 경과)×0.25 + 동일사안 보도 2건→0.34×0.10 = 60.9/100"
         },
         {
-          "title": "트럼프 \"美금리 너무 높은 건 연준 잘못…대폭 인하 필요\"",
-          "source": "매일경제 마켓",
-          "publisher_domain": "stock.mk.co.kr",
-          "published_at": "2026-12-06T16:38:43+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kWHlubE9VRHVDU3MtdWNwMVVmVWtJNmlJeVM1MDQ2ZXBvZTFBNGNJNm1RdnFxcFRlTFc5djJBU2ZoN0lBeS02WUwxMWpPVWxGbUE?oc=5",
+          "title": "Fed Dot Plot Explained: December 2026 FOMC",
+          "source": "Longbridge",
+          "publisher_domain": "longbridge.com",
+          "published_at": "2026-12-21T21:24:39+00:00",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMWlud2dOa1BET2g5clJqOU9CZXd6UmJNaDc0Y1NnOVduU2d2ejJSVWN4YldYYnB1WVRTelItWXdYRUpXeFo2TGxWbW40cGl0dXpUNG13QTdkbUNMZ20zN3FVdHAta2JmRXFWcnZieUJONTB2N0hwRDBLT3VPYmJpMEtBQ1d3TWdfajBjVzlXUHNQZGJweWRmdHlXNFNzclN2M29yU3VUeWRPRllHZDdnYmJYeW94bndzX05MMHpYSDI4Y0hZUm9n?oc=5",
           "url_is_google_redirect": true,
           "snippet": "",
           "provider": "google_news_rss",
-          "query": "연준 금리 인하 결정",
-          "feed": "ko",
-          "importance_score": 58.0,
-          "importance_basis": "매체티어 0.80(mk.co.kr)×0.40 + 키워드적중 3개→0.90×0.25 + 최신성 0.14(14.2일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 58.0/100"
+          "query": "Fed rate decision FOMC",
+          "feed": "en",
+          "importance_score": 59.7,
+          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 4개→1.00×0.25 + 최신성 0.99(0.1일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 59.7/100"
         },
         {
           "title": "S&P500 Forecast: SPX slips ahead of the FOMC rate decision & Nvidia filing deadline",
           "source": "Forex.com",
           "publisher_domain": "forex.com",
-          "published_at": "2026-12-20T15:04:10+00:00",
+          "published_at": "2026-12-21T06:02:44+00:00",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQelNYcjNzOXdtZnhBVHJodThvMkY3Q204Q1hLYk5MVU5tRTVhSjY4bkJja0huSlY4aHBUMjZzeGZwWXI0Y2lPRmpkanpWUjdmUGRNUV9oVURHLUVIS2FLOEk4RVllaWNhS3RqMnhUTVZXZm1xN0JCY1BGTnJlbDRMMjNzYVFsdlFUZEhiVXpveU5lTlNDVnVpQ3ZHd2U4Xzg1ZV9XbDlyVkdhbzNQR0t0VERrbzQyNm9DY2xZLW15MWZpY0VoR0NkSzZhVTRKZw?oc=5",
           "url_is_google_redirect": true,
           "snippet": "",
           "provider": "google_news_rss",
           "query": "Fed rate decision FOMC",
           "feed": "en",
-          "importance_score": 56.7,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 3개→0.90×0.25 + 최신성 0.97(0.2일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 56.7/100"
+          "importance_score": 55.1,
+          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 3개→0.90×0.25 + 최신성 0.90(0.7일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 55.1/100"
         },
         {
-          "title": "Fed Raises Rates Again and Plans for More",
-          "source": "The New York Times",
-          "publisher_domain": "nytimes.com",
-          "published_at": "2026-12-13T08:00:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb1o2akRJTUU4Z2lSZFNPczRjdi1JWXZSTDBUWE1UUlgzdnRJd1h3S0s4OWIteWY3R2V6b3BaRGRxX3RCa1FMenVweTdMSFFXd09XbmtFTUZGRTA0Ynh5cEw3TG9DQmg3SmY0UXNVMUpDVmU2U0NwSUtTWDIycmpLSA?oc=5",
+          "title": "Fed Raises Rates, Projects Two Additional Hikes in 2027",
+          "source": "Bloomberg.com",
+          "publisher_domain": "bloomberg.com",
+          "published_at": "2026-12-09T08:00:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOem1mT0dlejFJQVFLM1BscFRQXzhPdm9aQ1d4eGU5Rng3RUhOUEVpS3JhRVBpOWprWVFqSGllWlVzNXUxR0VuWTJGMTBZcG50M1FDaHd1RnZkcXN1TExHVG1BWkRYdVJoY2NhOVFTbW80Q01BSk9EMXNHdVhzRWJzazNsd0JrMDIycVphQlc5NzNkTnhGbE9RU2dWQmNXdXE5SF9yRDhWQko?oc=5",
           "url_is_google_redirect": true,
           "snippet": "",
           "provider": "google_news_rss",
           "query": "Fed rate decision FOMC",
           "feed": "en",
-          "importance_score": 56.3,
-          "importance_basis": "매체티어 1.00(nytimes.com)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.35(7.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 56.3/100"
+          "importance_score": 51.8,
+          "importance_basis": "매체티어 1.00(bloomberg.com)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.17(12.6일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 51.8/100"
         }
       ]
     },
@@ -494,7 +494,7 @@
         "google_news_rss"
       ],
       "errors": [],
-      "fetched_at": "2026-12-20T20:30:50.496613+00:00",
+      "fetched_at": "2026-12-21T23:28:12.351423+00:00",
       "articles": [
         {
           "title": "The Federal Reserve’s balance sheet yo-yo",
@@ -507,22 +507,22 @@
           "provider": "google_news_rss",
           "query": "Fed balance sheet quantitative tightening",
           "feed": "en",
-          "importance_score": 55.5,
-          "importance_basis": "매체티어 1.00(ft.com)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.02(28.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 55.5/100"
+          "importance_score": 55.4,
+          "importance_basis": "매체티어 1.00(ft.com)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.02(29.6일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 55.4/100"
         },
         {
-          "title": "US Fed Balance Sheet (Dec/16) 6.750T (Prev. 6.743T)",
-          "source": "Newsquawk",
-          "publisher_domain": "newsquawk.com",
-          "published_at": "2026-12-17T21:50:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNUwtUE80S24tUVJsdHI0N1JZR0JJeTEyUkZUdl8wdmYtaE12amZPQzFGQlUwNnltZmEzMFhyUjBRa09Mc2ZVclhkSkFPLWhGa3NiVzYtUFFqdm9tVnFXUnViczdkUVpMQ1M3WGhJVHNXOHVHQzJ5QXZobmFIaS16ckxRSVhtZw?oc=5",
+          "title": "The Fed Tightens And Eases At The Same Time (SPY)",
+          "source": "Seeking Alpha",
+          "publisher_domain": "seekingalpha.com",
+          "published_at": "2026-12-21T13:32:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSDR0VWRMMDd4MURlNW1DMUkwR3FaYUFUMFZ1dGNseEREcEpyd3ZmVktnZ09lSHBlazB4VWN1OTExN2tLYlotWWdpZlNJbWEyNFRVdldseDg3U3B3R01WcDRuUk5fZWZtb2lOSmdqRjVWWlRIdFk4OUlkbTdXSkNRTzd3dTJSMGlTa2FQVQ?oc=5",
           "url_is_google_redirect": true,
           "snippet": "",
           "provider": "google_news_rss",
           "query": "Fed balance sheet quantitative tightening",
           "feed": "en",
-          "importance_score": 49.1,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 3개→0.90×0.25 + 최신성 0.66(2.9일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 49.1/100"
+          "importance_score": 47.1,
+          "importance_basis": "매체티어 0.40(seekingalpha.com)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.94(0.4일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 47.1/100"
         },
         {
           "title": "How The Fed's $1.1 Trillion Unrealized Loss Will Hinder Balance Sheet Reduction (SPY)",
@@ -535,8 +535,8 @@
           "provider": "google_news_rss",
           "query": "Fed balance sheet quantitative tightening",
           "feed": "en",
-          "importance_score": 40.0,
-          "importance_basis": "매체티어 0.40(seekingalpha.com)×0.40 + 키워드적중 3개→0.90×0.25 + 최신성 0.06(20.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 40.0/100"
+          "importance_score": 39.7,
+          "importance_basis": "매체티어 0.40(seekingalpha.com)×0.40 + 키워드적중 3개→0.90×0.25 + 최신성 0.05(21.6일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 39.7/100"
         },
         {
           "title": "Unexpected Outcomes, Five Years After the Fed’s \"Trillion-Dollar Helicopter\" Cash Drop",
@@ -549,8 +549,8 @@
           "provider": "google_news_rss",
           "query": "Fed balance sheet quantitative tightening",
           "feed": "en",
-          "importance_score": 34.3,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.67(2.9일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 34.3/100"
+          "importance_score": 31.9,
+          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.57(4.0일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 31.9/100"
         },
         {
           "title": "美 연준, 단기국채 최대 2000억달러 매입 가능성…자산 축소 구상과 충돌",
@@ -563,8 +563,8 @@
           "provider": "google_news_rss",
           "query": "연준 대차대조표 축소",
           "feed": "ko",
-          "importance_score": 30.8,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.23(10.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 30.8/100"
+          "importance_score": 30.0,
+          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.20(11.6일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 30.0/100"
         }
       ]
     },
@@ -574,7 +574,7 @@
       "relevance_terms": [],
       "dropped_irrelevant": 0,
       "status_reason": null,
-      "found_count": 45,
+      "found_count": 50,
       "returned_count": 5,
       "keywords": [
         "bank reserves scarcity repo market",
@@ -632,7 +632,7 @@
         "google_news_rss"
       ],
       "errors": [],
-      "fetched_at": "2026-12-20T20:31:03.437629+00:00",
+      "fetched_at": "2026-12-21T23:28:24.959040+00:00",
       "articles": [
         {
           "title": "US funding markets face modest year-end stress, but debt ceiling risks loom",
@@ -645,8 +645,8 @@
           "provider": "google_news_rss",
           "query": "repo market funding pressure",
           "feed": "en",
-          "importance_score": 73.5,
-          "importance_basis": "매체티어 1.00(reuters.com)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.74(2.2일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 73.5/100"
+          "importance_score": 70.8,
+          "importance_basis": "매체티어 1.00(reuters.com)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.63(3.3일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 70.8/100"
         },
         {
           "title": "한은, 외화 지급준비금 이자지급 내년 6월 종료키로",
@@ -659,22 +659,8 @@
           "provider": "google_news_rss",
           "query": "은행 지급준비금",
           "feed": "ko",
-          "importance_score": 56.7,
-          "importance_basis": "매체티어 1.00(yna.co.kr)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.23(10.5일 경과)×0.25 + 동일사안 보도 2건→0.34×0.10 = 56.7/100"
-        },
-        {
-          "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
-          "source": "CNBC",
-          "publisher_domain": "cnbc.com",
-          "published_at": "2026-12-17T12:00:01+00:00",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbGtmSmFiVHNxdXk3Y211ZGlidjFJNHRFVmdpRi1BQmZ4UlAybzkxdWJWelhzWnY4UUFVQnl5OThSTXZINEdrdGpPOVdzN1AzYS1CWVNCYzVzVlBkWDdJdjlZMXhsa193MjJBLTgtaE1mWkVNOUtCaVNzd0dLT2FVR1JZVHdxUdIBiwFBVV95cUxQXzlzbmE0TnpIQ2Njd2F0bEJELTVaVGtyeXpNY3ZOUklBbmZKNzVXcnlTQlJhaF80Q3JLMnVNLWxaMDJoNks4Y2dmbDRsWDJQaTVCSVVKUWJ1SDhTS0o3YTVFQTZHcVdqaS1rMHFWZEctSklHd2tBTzR1bmI3TmYzMlNGcGdKWkVFNW9R?oc=5",
-          "url_is_google_redirect": true,
-          "snippet": "",
-          "provider": "google_news_rss",
-          "query": "bank reserves Fed",
-          "feed": "en",
-          "importance_score": 55.2,
-          "importance_basis": "매체티어 0.80(cnbc.com)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.63(3.4일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 55.2/100"
+          "importance_score": 59.3,
+          "importance_basis": "매체티어 1.00(yna.co.kr)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.20(11.6일 경과)×0.25 + 동일사안 보도 3건→0.68×0.10 = 59.3/100"
         },
         {
           "title": "US banks tap Fed repo facility for $65 billion as month-end funding pressure weighs By Reuters",
@@ -687,22 +673,36 @@
           "provider": "google_news_rss",
           "query": "repo market funding pressure",
           "feed": "en",
-          "importance_score": 53.9,
-          "importance_basis": "매체티어 0.60(investing.com)×0.40 + 키워드적중 4개→1.00×0.25 + 최신성 0.06(20.5일 경과)×0.25 + 동일사안 보도 2건→0.34×0.10 = 53.9/100"
+          "importance_score": 53.6,
+          "importance_basis": "매체티어 0.60(investing.com)×0.40 + 키워드적중 4개→1.00×0.25 + 최신성 0.05(21.6일 경과)×0.25 + 동일사안 보도 2건→0.34×0.10 = 53.6/100"
         },
         {
-          "title": "美 연준, 연말 자금 경색 막는다…단기국채 100억 달러 매입 재개｜Global Money Club",
-          "source": "중앙일보",
-          "publisher_domain": "joongang.co.kr",
-          "published_at": "2026-12-12T08:00:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42Z05OZXA4TC1oaDNqaW1yNzdNbVhuaEFoSFdBdXNWMWotQlZFeGZaaTZZRm1nbVBJWXE2N1pKZWthOG5EczRtSEhuYVVfVXplMllYYzJtRDRDMjQ?oc=5",
+          "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+          "source": "CNBC",
+          "publisher_domain": "cnbc.com",
+          "published_at": "2026-12-17T12:00:01+00:00",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbGtmSmFiVHNxdXk3Y211ZGlidjFJNHRFVmdpRi1BQmZ4UlAybzkxdWJWelhzWnY4UUFVQnl5OThSTXZINEdrdGpPOVdzN1AzYS1CWVNCYzVzVlBkWDdJdjlZMXhsa193MjJBLTgtaE1mWkVNOUtCaVNzd0dLT2FVR1JZVHdxUdIBiwFBVV95cUxQXzlzbmE0TnpIQ2Njd2F0bEJELTVaVGtyeXpNY3ZOUklBbmZKNzVXcnlTQlJhaF80Q3JLMnVNLWxaMDJoNks4Y2dmbDRsWDJQaTVCSVVKUWJ1SDhTS0o3YTVFQTZHcVdqaS1rMHFWZEctSklHd2tBTzR1bmI3TmYzMlNGcGdKWkVFNW9R?oc=5",
           "url_is_google_redirect": true,
           "snippet": "",
           "provider": "google_news_rss",
-          "query": "단기자금시장 경색",
-          "feed": "ko",
-          "importance_score": 47.2,
-          "importance_basis": "매체티어 0.80(joongang.co.kr)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.31(8.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 47.2/100"
+          "query": "bank reserves Fed",
+          "feed": "en",
+          "importance_score": 52.9,
+          "importance_basis": "매체티어 0.80(cnbc.com)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.54(4.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 52.9/100"
+        },
+        {
+          "title": "Divided Fed Finalizes Looser Capital Rules for Banks",
+          "source": "The New York Times",
+          "publisher_domain": "nytimes.com",
+          "published_at": "2026-12-10T08:00:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdlZQZVN3aG5vRE1KSVNZRWVtS2ZIM0ZJTEJWbF80aVZRSWJHU0tWTml5aENXODFvOWFDVGhuNVZxVnB4SHd5WElycW1ZOWV5V0RpTHNIYmpHMU9rTkdaOGZtTTZWZGt5R2tzaG5fMTRqNzV3YmF5RkZxYlZtdVZraGlpSThiRWR4WmxsbnR0MA?oc=5",
+          "url_is_google_redirect": true,
+          "snippet": "",
+          "provider": "google_news_rss",
+          "query": "bank reserves Fed",
+          "feed": "en",
+          "importance_score": 52.5,
+          "importance_basis": "매체티어 1.00(nytimes.com)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.20(11.6일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 52.5/100"
         }
       ]
     },
@@ -712,7 +712,7 @@
       "relevance_terms": [],
       "dropped_irrelevant": 0,
       "status_reason": null,
-      "found_count": 18,
+      "found_count": 17,
       "returned_count": 5,
       "keywords": [
         "net liquidity TGA drain",
@@ -746,11 +746,11 @@
         "google_news_rss"
       ],
       "errors": [],
-      "fetched_at": "2026-12-20T20:31:36.933485+00:00",
+      "fetched_at": "2026-12-21T23:28:49.531576+00:00",
       "articles": [
         {
           "title": "Fed Starts Reserve Management Buying for First Time Since August",
-          "source": "Bloomberg",
+          "source": "Bloomberg.com",
           "publisher_domain": "bloomberg.com",
           "published_at": "2026-12-11T08:00:00+00:00",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX2xQbnFUdS0tUHRtM0ZKTU1jOEdjV0cwTy1lV0xqQ0I1U0xVa3pqSXR0MEZhUXpGUXVDNkYzaVcwNE5ZNEs1Q1FMMEIxRWM4M182a0ZUa1dybmJzSS1zODg2V21ZNGZYb1o2U3pTS0c0eGh0Q3VFTnRLbWo5azZUMnRaQndYUDlCWlJpR201U2t2Q0hnc2NaVjdsLUZ5ZHVrVjAtUjJ0R0dSUUlaU0dHYkZXNWtmUQ?oc=5",
@@ -759,8 +759,8 @@
           "provider": "google_news_rss",
           "query": "Treasury General Account rebuild bill issuance",
           "feed": "en",
-          "importance_score": 46.7,
-          "importance_basis": "매체티어 1.00(bloomberg.com)×0.40 + 키워드적중 0개→0.00×0.25 + 최신성 0.27(9.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 46.7/100"
+          "importance_score": 45.7,
+          "importance_basis": "매체티어 1.00(bloomberg.com)×0.40 + 키워드적중 0개→0.00×0.25 + 최신성 0.23(10.6일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 45.7/100"
         },
         {
           "title": "China's central bank to drain net $29.9 bn via lending facility",
@@ -773,8 +773,8 @@
           "provider": "google_news_rss",
           "query": "reverse repo facility drain",
           "feed": "en",
-          "importance_score": 33.3,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 3개→0.90×0.25 + 최신성 0.03(25.1일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 33.3/100"
+          "importance_score": 33.2,
+          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 3개→0.90×0.25 + 최신성 0.03(26.2일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 33.2/100"
         },
         {
           "title": "China’s Central Bank to Drain Net USD45 Billion via Outright Reverse Repos in November",
@@ -788,7 +788,7 @@
           "query": "reverse repo facility drain",
           "feed": "en",
           "importance_score": 32.7,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 3개→0.90×0.25 + 최신성 0.01(34.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 32.7/100"
+          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 3개→0.90×0.25 + 최신성 0.01(35.6일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 32.7/100"
         },
         {
           "title": "Triple Pressures on Fed, Treasury, and Congress Mount: Goldman Sachs Warns of Liquidity Crisis in 2027",
@@ -802,7 +802,7 @@
           "query": "Treasury General Account rebuild bill issuance",
           "feed": "en",
           "importance_score": 28.5,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.00(40.5일 경과)×0.25 + 동일사안 보도 2건→0.34×0.10 = 28.5/100"
+          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.00(41.6일 경과)×0.25 + 동일사안 보도 2건→0.34×0.10 = 28.5/100"
         },
         {
           "title": "Goldman Sachs Warns of Liquidity Crisis Risk in 2027 Amid Fed, Treasury, and Congressional Pressures",
@@ -816,7 +816,7 @@
           "query": "Treasury General Account rebuild bill issuance",
           "feed": "en",
           "importance_score": 28.5,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.00(40.5일 경과)×0.25 + 동일사안 보도 2건→0.34×0.10 = 28.5/100"
+          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.00(41.6일 경과)×0.25 + 동일사안 보도 2건→0.34×0.10 = 28.5/100"
         }
       ]
     },
@@ -826,7 +826,7 @@
       "relevance_terms": [],
       "dropped_irrelevant": 0,
       "status_reason": null,
-      "found_count": 7,
+      "found_count": 9,
       "returned_count": 5,
       "keywords": [
         "Treasury General Account balance",
@@ -854,7 +854,7 @@
         "google_news_rss"
       ],
       "errors": [],
-      "fetched_at": "2026-12-20T20:31:48.914784+00:00",
+      "fetched_at": "2026-12-21T23:29:01.559089+00:00",
       "articles": [
         {
           "title": "The Federal Reserve’s balance sheet yo-yo",
@@ -867,8 +867,8 @@
           "provider": "google_news_rss",
           "query": "debt ceiling TGA",
           "feed": "en",
-          "importance_score": 48.0,
-          "importance_basis": "매체티어 1.00(ft.com)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.02(28.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 48.0/100"
+          "importance_score": 47.9,
+          "importance_basis": "매체티어 1.00(ft.com)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.02(29.6일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 47.9/100"
         },
         {
           "title": "U.S. Treasury Daily Cash Balance: Dec. 17, 2026",
@@ -881,50 +881,50 @@
           "provider": "google_news_rss",
           "query": "Treasury General Account balance",
           "feed": "en",
-          "importance_score": 44.0,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.76(2.0일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 44.0/100"
+          "importance_score": 41.3,
+          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.65(3.1일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 41.3/100"
+        },
+        {
+          "title": "The Debt Ceiling Redux (SPY)",
+          "source": "Seeking Alpha",
+          "publisher_domain": "seekingalpha.com",
+          "published_at": "2026-12-15T14:30:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RdV9OLTk5c3Byc0NHTFNJUnB3dWFRRlpJVmZmbk12WldGRW05bEc3NjNpcVJqMEg0T2VEbFNwdC1vNW1Ub1NhTElScGhjWnQxRldmVHVHLWx6TllTNlVtajRjWHp3M3hvVTRqaHE2QXc?oc=5",
+          "url_is_google_redirect": true,
+          "snippet": "",
+          "provider": "google_news_rss",
+          "query": "debt ceiling TGA",
+          "feed": "en",
+          "importance_score": 41.3,
+          "importance_basis": "매체티어 0.40(seekingalpha.com)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.41(6.4일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 41.3/100"
+        },
+        {
+          "title": "U.S. Treasury Daily Cash Balance and Transactions | December 18, 2026",
+          "source": "IndexBox",
+          "publisher_domain": "indexbox.io",
+          "published_at": "2026-12-18T08:00:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYVNLbVVNWHNpb2wxMzgxdHNyU3FwdmY1ejBCY3dqZVZ6WFJSLU9iaF9CUkZoemxvMTZJN1BzREtxQUJSSV9LeG9XeEQ4eFNGcnVSVTZ5Y3NDQmRCLWJfT3k2WnBQVU9VMk8wMnlXMlVKWHRsZjBOdjd0TlBfMVhyRHRhbEZiZklsRXVPRDdxRlR3Zw?oc=5",
+          "url_is_google_redirect": true,
+          "snippet": "",
+          "provider": "google_news_rss",
+          "query": "Treasury General Account balance",
+          "feed": "en",
+          "importance_score": 40.1,
+          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.60(3.6일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 40.1/100"
         },
         {
           "title": "Treasury General Account Drops 25,146 as Withdrawals Outpace Deposits",
           "source": "IndexBox",
           "publisher_domain": "indexbox.io",
-          "published_at": "2026-12-09T22:10:34+00:00",
+          "published_at": "2026-12-09T08:00:00+00:00",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORm9vY2tiNEN3dk1DQ3Z1MUl0YmxHWk8xNWQtRHBRLW4zY3RPd2lzcnJpQnBDSC0zNktSMmE4MXJ2ZE1rVG1DLU0yY19OZnI2Qi1FWExSZ1RSVUI4OTJmd2JueHI1OGptX3JkcWhrOTV5SGJ6SG9aQU9lRUs2Z2wzd2hQbFRVb3BNUTZtY2JKaEV3eFoya21fQWJYeFU5WEE?oc=5",
           "url_is_google_redirect": true,
           "snippet": "",
           "provider": "google_news_rss",
           "query": "Treasury General Account balance",
           "feed": "en",
-          "importance_score": 38.0,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 3개→0.90×0.25 + 최신성 0.22(10.9일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 38.0/100"
-        },
-        {
-          "title": "U.S. Treasury Cash Balance Increases to $847.773 Billion",
-          "source": "IndexBox",
-          "publisher_domain": "indexbox.io",
-          "published_at": "2026-12-15T21:41:32+00:00",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMUpRazEzTEMwa1dwRDRwM0VxZ1R5UFhCZ3ZrdmtDNFExVXpoM3ZjM1B6VEczcWNGYnZwcGNJVTlYdnlVY0VJTW83b2VUU1Nwa2FZWUFkemhpc1lRd1NucUdCWEJ1YUx2d2VUNk56ZEppNzNzSHljenhrdDNNNHJFd0hoQWp0Z0JjTUp4OQ?oc=5",
-          "url_is_google_redirect": true,
-          "snippet": "",
-          "provider": "google_news_rss",
-          "query": "Treasury General Account balance",
-          "feed": "en",
-          "importance_score": 37.6,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.50(5.0일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 37.6/100"
-        },
-        {
-          "title": "What Affects Contact with the Debt Limit and the X-Date?",
-          "source": "National Taxpayers Union",
-          "publisher_domain": "ntu.org",
-          "published_at": "2026-11-12T08:00:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ254YndibDhlRkZXZ3ZXa3pqOUxNSlZwN0FvbWJFN2dPQUt2LWNEMjkxRmU5ODFWazlBWW5IRkJLcmY3MHIyZDFSczBucjBXWmFhZ3lWejNLSHlNYWtyOEJMMVI5N2Jta2ZIVHdobFRGWUN3WG5rdV9FeXphWVFrT0M5dmo1cGcwYk9TcllXbUREbVItSWEtX3JZZw?oc=5",
-          "url_is_google_redirect": true,
-          "snippet": "",
-          "provider": "google_news_rss",
-          "query": "Treasury General Account balance",
-          "feed": "en",
-          "importance_score": 17.6,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.00(38.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 17.6/100"
+          "importance_score": 36.8,
+          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 3개→0.90×0.25 + 최신성 0.17(12.6일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 36.8/100"
         }
       ]
     },
@@ -934,7 +934,7 @@
       "relevance_terms": [],
       "dropped_irrelevant": 0,
       "status_reason": null,
-      "found_count": 47,
+      "found_count": 46,
       "returned_count": 5,
       "keywords": [
         "reverse repo facility balance zero",
@@ -960,7 +960,7 @@
         {
           "keyword": "역레포 잔고 소진",
           "feed": "ko",
-          "count": 8
+          "count": 9
         },
         {
           "keyword": "reverse repo facility",
@@ -992,22 +992,8 @@
         "google_news_rss"
       ],
       "errors": [],
-      "fetched_at": "2026-12-20T20:31:58.581815+00:00",
+      "fetched_at": "2026-12-21T23:29:11.049587+00:00",
       "articles": [
-        {
-          "title": "Something Weird Is Going On in Money Markets",
-          "source": "Bloomberg",
-          "publisher_domain": "bloomberg.com",
-          "published_at": "2026-12-18T08:00:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOVpfdThtbzBkRUdJTFFkVElDLWpkdW5NLThqeVJ3MjZIRmRmSEJua1U3d3BJNEFjVmw4eUhMbmQ0bXJ3dzBOY1FlWVR4cnJ2WGpzTFJPOGs5cERKSGItSGE1LUJxUXNIQ0E1ajJVOTVqdXZyOFpKZFBNcTVYWV96d3R5VTB4NzBMdEkwblg2QzZZSDhhWlBfQ1VILWNJWWM?oc=5",
-          "url_is_google_redirect": true,
-          "snippet": "",
-          "provider": "google_news_rss",
-          "query": "money market funds Treasury bills",
-          "feed": "en",
-          "importance_score": 65.1,
-          "importance_basis": "매체티어 1.00(bloomberg.com)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.70(2.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 65.1/100"
-        },
         {
           "title": "Nearly half of U.S. workers couldn’t cover 3 months of bills if they lost their job—but you may have to save less than you think, says expert",
           "source": "CNBC",
@@ -1019,36 +1005,36 @@
           "provider": "google_news_rss",
           "query": "money market funds Treasury bills",
           "feed": "en",
-          "importance_score": 63.6,
-          "importance_basis": "매체티어 0.80(cnbc.com)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.96(0.3일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 63.6/100"
+          "importance_score": 60.1,
+          "importance_basis": "매체티어 0.80(cnbc.com)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.82(1.4일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 60.1/100"
         },
         {
-          "title": "5 Best Money Market Mutual Funds Of 2026",
-          "source": "Forbes",
-          "publisher_domain": "forbes.com",
-          "published_at": "2026-12-15T12:31:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZjF0RzBPMU0wV0lnaW4zRUg4RmNFcFJPdmE0VW5UcHQwTm5fUXpnZ1hFRlIwTnp6dG1pYXZZbF9FdXN1OUFud1AzOGtQTFdmdFNSTXBMY0NFTHpOcjQzcEpmeEM5ZEgwR2E0Y3Iwc2xOOFY2YXI2UlVfd0FYQnN5b0d3?oc=5",
+          "title": "삼성증권, 발행어음형 CMA 이벤트…5000명에 현금 3만원",
+          "source": "뉴시스",
+          "publisher_domain": "newsis.com",
+          "published_at": "2026-12-21T07:55:57+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZQkxyX09uSmhpNEM1bGozYXRIbHI1eklfMEFMd2dyNHY0ZHA3cm5hbERqLXFXeUhONU5XNk1kT0p1SEtSZTR3Z3g3WFpQMG5oVW9NLU9sVnFkRTNwX2tzTdIBeEFVX3lxTE1YbFNBZ3RKMWFxNzJadVpjUmpOQXlETndzaEhOZmd0dDhaRUFLeWZFbDZPNGVDTGVZM0tsd1JNQnBRS0huNDZ5MDdzQkY4ZUg3WkFoNDRLOEw5WEZFV2hWa01XQWpQeTA5YzMxQWM2djh2OXNubE1PQw?oc=5",
           "url_is_google_redirect": true,
           "snippet": "",
           "provider": "google_news_rss",
-          "query": "money market funds Treasury bills",
-          "feed": "en",
-          "importance_score": 58.4,
-          "importance_basis": "매체티어 0.60(forbes.com)×0.40 + 키워드적중 3개→0.90×0.25 + 최신성 0.48(5.3일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 58.4/100"
+          "query": "머니마켓펀드 자금",
+          "feed": "ko",
+          "importance_score": 50.3,
+          "importance_basis": "매체티어 0.60(newsis.com)×0.40 + 키워드적중 0개→0.00×0.25 + 최신성 0.91(0.6일 경과)×0.25 + 동일사안 보도 2건→0.34×0.10 = 50.3/100"
         },
         {
-          "title": "Scott Bessent’s ‘stealth QE’ is going into overdrive",
-          "source": "Financial Times",
-          "publisher_domain": "ft.com",
-          "published_at": "2026-12-18T12:30:10+00:00",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nTm11b0hOVnUtUmRZS1FKbll3REpoR21lWFdtZDlfWVNmZ2pDVUdiY3k1dU9SOTNrS2VRT0Izak9IbG5EOEZDYXdEVUFXdmloM2p6d3NGTmdhY05JcUVZU0FDV0VabHBCNTRmM0RJanU?oc=5",
+          "title": "삼성증권, 발행어음형 CMA에 입금하면 '3만원'",
+          "source": "이데일리",
+          "publisher_domain": "edaily.co.kr",
+          "published_at": "2026-12-21T05:51:46+00:00",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcWxSM29vUjZWTmhsQWgwN3VxQkpCSFZMd29QLWcwYzd3SlVLZHJqRFdaaFpralpNMlVwcC11TXI0VXRqOXlwZFJDYkZCLWhCemxLTXdqNXhybkRWNUxoRVBuclRMS0pycHBUSVFpNnZycVRvY1V6UUVlNG1acVlQeA?oc=5",
           "url_is_google_redirect": true,
           "snippet": "",
           "provider": "google_news_rss",
-          "query": "money market funds Treasury bills",
-          "feed": "en",
-          "importance_score": 58.1,
-          "importance_basis": "매체티어 1.00(ft.com)×0.40 + 키워드적중 0개→0.00×0.25 + 최신성 0.72(2.3일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 58.1/100"
+          "query": "머니마켓펀드 자금",
+          "feed": "ko",
+          "importance_score": 46.6,
+          "importance_basis": "매체티어 0.60(edaily.co.kr)×0.40 + 키워드적중 0개→0.00×0.25 + 최신성 0.90(0.7일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 46.6/100"
         },
         {
           "title": "Money Market Funds Are Paying Retirees Real Interest Again. Is $500,000 in Them Enough to Live On?",
@@ -1061,8 +1047,22 @@
           "provider": "google_news_rss",
           "query": "money market funds Treasury bills",
           "feed": "en",
-          "importance_score": 48.6,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 3개→0.90×0.25 + 최신성 0.64(3.2일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 48.6/100"
+          "importance_score": 46.3,
+          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 3개→0.90×0.25 + 최신성 0.55(4.3일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 46.3/100"
+        },
+        {
+          "title": "Money Market Funds Are Giving Dividend Stocks a Run for Their Money After the Fed’s Latest Rate Hike",
+          "source": "Yahoo Finance",
+          "publisher_domain": "finance.yahoo.com",
+          "published_at": "2026-12-11T08:00:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONU81QUdwRkhKQzNidVVLbzdzVURHUmdvSV9NVGpyczd1anJjbnpVajdlMXYzUml4TUxKWWdwWGMwWTV3bGF4NUgyMXlrc3I0SWlMZTFLbGxJc1d1N2U3MGwweUNZeW1nY3kzV1JQWHBVVU90eGN6Rnk5aTZERGFkTGd3amVEblVXSmxPQlhZTjQ4VlFNUDctcVYyMEs3T2Iy?oc=5",
+          "url_is_google_redirect": true,
+          "snippet": "",
+          "provider": "google_news_rss",
+          "query": "money market funds Treasury bills",
+          "feed": "en",
+          "importance_score": 44.2,
+          "importance_basis": "매체티어 0.40(yahoo.com)×0.40 + 키워드적중 3개→0.90×0.25 + 최신성 0.23(10.6일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 44.2/100"
         }
       ]
     },
@@ -1073,7 +1073,7 @@
         "028050",
         "삼성E&A"
       ],
-      "dropped_irrelevant": 5,
+      "dropped_irrelevant": 3,
       "status_reason": "중복 제거 후 2건만 확보됨 (목표 5건)",
       "found_count": 2,
       "returned_count": 2,
@@ -1102,14 +1102,14 @@
         {
           "keyword": "삼성E&A 증설 가동",
           "feed": "ko",
-          "count": 25
+          "count": 21
         }
       ],
       "providers_used": [
         "google_news_rss"
       ],
       "errors": [],
-      "fetched_at": "2026-12-20T20:32:23.410341+00:00",
+      "fetched_at": "2026-12-21T23:29:35.541189+00:00",
       "articles": [
         {
           "title": "삼성E&A, 카자흐 정유공장 '연 900만톤' 증설 기본설계 정조준",
@@ -1122,8 +1122,8 @@
           "provider": "google_news_rss",
           "query": "삼성E&A 증설 가동",
           "feed": "ko",
-          "importance_score": 25.2,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.01(36.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 25.2/100"
+          "importance_score": 25.1,
+          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.01(37.6일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 25.1/100"
         },
         {
           "title": "삼성E&A, 페트로팩 사업 지분 인수…10년 묵은 해외 현장 '뒷정리'",
@@ -1136,8 +1136,8 @@
           "provider": "google_news_rss",
           "query": "삼성E&A 증설 가동",
           "feed": "ko",
-          "importance_score": 21.9,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.18(12.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 21.9/100"
+          "importance_score": 21.3,
+          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.15(13.6일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 21.3/100"
         }
       ]
     },
@@ -1148,10 +1148,10 @@
         "028050",
         "삼성E&A"
       ],
-      "dropped_irrelevant": 15,
-      "status_reason": "중복 제거 후 3건만 확보됨 (목표 5건)",
-      "found_count": 3,
-      "returned_count": 3,
+      "dropped_irrelevant": 16,
+      "status_reason": "중복 제거 후 2건만 확보됨 (목표 5건)",
+      "found_count": 2,
+      "returned_count": 2,
       "keywords": [
         "삼성E&A long term supply agreement",
         "삼성E&A capex completion customer commitment",
@@ -1184,7 +1184,7 @@
         "google_news_rss"
       ],
       "errors": [],
-      "fetched_at": "2026-12-20T20:32:35.708532+00:00",
+      "fetched_at": "2026-12-21T23:29:47.565542+00:00",
       "articles": [
         {
           "title": "“삼성전자 덕에 일감 쏟아진다”…삼성E&A 목표가↑",
@@ -1197,22 +1197,8 @@
           "provider": "google_news_rss",
           "query": "삼성E&A 증설 완료",
           "feed": "ko",
-          "importance_score": 56.3,
-          "importance_basis": "매체티어 0.80(mk.co.kr)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.67(2.9일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 56.3/100"
-        },
-        {
-          "title": "삼성E&A, 삼성전자 P5 FAB Ph1 평택 공사 수주",
-          "source": "톱스타뉴스",
-          "publisher_domain": "topstarnews.net",
-          "published_at": "2026-12-15T00:11:57+00:00",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHenlvSEFDYVY0TkFpWkVSRVVQOVhrQVdOaXpSaldfc0U3b2QxbXdnbDlhOVk4N2hqQ3BOYlcwcGF0c0JMUmlKd0U0MWs3elhrZkU5eUFjNGdndHpLUWUySWRxSWhYUGJBRGJUTWpxZ2o4Zw?oc=5",
-          "url_is_google_redirect": true,
-          "snippet": "",
-          "provider": "google_news_rss",
-          "query": "삼성E&A 장기 공급계약 체결",
-          "feed": "ko",
-          "importance_score": 28.6,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.44(5.8일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 28.6/100"
+          "importance_score": 53.9,
+          "importance_basis": "매체티어 0.80(mk.co.kr)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.57(4.0일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 53.9/100"
         },
         {
           "title": "[전일 주요공시] 삼성E&AㆍHD한국조선해양ㆍ파라다이스 등",
@@ -1225,8 +1211,8 @@
           "provider": "google_news_rss",
           "query": "삼성E&A 장기 공급계약 체결",
           "feed": "ko",
-          "importance_score": 19.9,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.10(16.9일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 19.9/100"
+          "importance_score": 19.6,
+          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.08(18.0일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 19.6/100"
         }
       ]
     },
@@ -1237,7 +1223,7 @@
         "028050",
         "삼성E&A"
       ],
-      "dropped_irrelevant": 0,
+      "dropped_irrelevant": 1,
       "status_reason": "검색은 수행됐으나 조건(최근 45일 이내)에 맞는 기사가 없습니다.",
       "found_count": 0,
       "returned_count": 0,
@@ -1261,19 +1247,19 @@
         {
           "keyword": "삼성E&A 판가 인상",
           "feed": "ko",
-          "count": 10
+          "count": 11
         },
         {
           "keyword": "삼성E&A 가격 인상 전가",
           "feed": "ko",
-          "count": 4
+          "count": 5
         }
       ],
       "providers_used": [
         "google_news_rss"
       ],
       "errors": [],
-      "fetched_at": "2026-12-20T20:32:47.116644+00:00",
+      "fetched_at": "2026-12-21T23:29:59.763184+00:00",
       "articles": []
     },
     "small:028050.KS:theme_bottleneck": {
@@ -1307,7 +1293,7 @@
         {
           "keyword": "삼성E&A 공급 병목",
           "feed": "ko",
-          "count": 9
+          "count": 10
         },
         {
           "keyword": "삼성E&A 독점 공급",
@@ -1319,222 +1305,8 @@
         "google_news_rss"
       ],
       "errors": [],
-      "fetched_at": "2026-12-20T20:32:59.313819+00:00",
+      "fetched_at": "2026-12-21T23:30:11.863986+00:00",
       "articles": []
-    },
-    "small:180640.KS:capacity_gap": {
-      "key": "small:180640.KS:capacity_gap",
-      "status": "no_results",
-      "relevance_terms": [
-        "180640",
-        "한진칼"
-      ],
-      "dropped_irrelevant": 7,
-      "status_reason": "검색은 수행됐으나 조건(최근 45일 이내)에 맞는 기사가 없습니다.",
-      "found_count": 0,
-      "returned_count": 0,
-      "keywords": [
-        "한진칼 capacity expansion sold out",
-        "한진칼 supply shortage easing",
-        "한진칼 캐파 부족 해소",
-        "한진칼 증설 가동"
-      ],
-      "queries": [
-        {
-          "keyword": "한진칼 capacity expansion sold out",
-          "feed": "ko",
-          "count": 0
-        },
-        {
-          "keyword": "한진칼 supply shortage easing",
-          "feed": "ko",
-          "count": 0
-        },
-        {
-          "keyword": "한진칼 캐파 부족 해소",
-          "feed": "ko",
-          "count": 0
-        },
-        {
-          "keyword": "한진칼 증설 가동",
-          "feed": "ko",
-          "count": 13
-        }
-      ],
-      "providers_used": [
-        "google_news_rss"
-      ],
-      "errors": [],
-      "fetched_at": "2026-12-20T20:33:11.036868+00:00",
-      "articles": []
-    },
-    "small:180640.KS:supply_locked": {
-      "key": "small:180640.KS:supply_locked",
-      "status": "no_results",
-      "relevance_terms": [
-        "180640",
-        "한진칼"
-      ],
-      "dropped_irrelevant": 6,
-      "status_reason": "검색은 수행됐으나 조건(최근 45일 이내)에 맞는 기사가 없습니다.",
-      "found_count": 0,
-      "returned_count": 0,
-      "keywords": [
-        "한진칼 long term supply agreement",
-        "한진칼 capex completion customer commitment",
-        "한진칼 장기 공급계약 체결",
-        "한진칼 증설 완료"
-      ],
-      "queries": [
-        {
-          "keyword": "한진칼 long term supply agreement",
-          "feed": "ko",
-          "count": 6
-        },
-        {
-          "keyword": "한진칼 capex completion customer commitment",
-          "feed": "ko",
-          "count": 0
-        },
-        {
-          "keyword": "한진칼 장기 공급계약 체결",
-          "feed": "ko",
-          "count": 25
-        },
-        {
-          "keyword": "한진칼 증설 완료",
-          "feed": "ko",
-          "count": 7
-        }
-      ],
-      "providers_used": [
-        "google_news_rss"
-      ],
-      "errors": [],
-      "fetched_at": "2026-12-20T20:33:22.829424+00:00",
-      "articles": []
-    },
-    "small:180640.KS:pricing_power": {
-      "key": "small:180640.KS:pricing_power",
-      "status": "partial",
-      "relevance_terms": [
-        "180640",
-        "한진칼"
-      ],
-      "dropped_irrelevant": 4,
-      "status_reason": "중복 제거 후 1건만 확보됨 (목표 5건)",
-      "found_count": 1,
-      "returned_count": 1,
-      "keywords": [
-        "한진칼 price increase announcement",
-        "한진칼 pricing power margin expansion",
-        "한진칼 판가 인상",
-        "한진칼 가격 인상 전가"
-      ],
-      "queries": [
-        {
-          "keyword": "한진칼 price increase announcement",
-          "feed": "ko",
-          "count": 0
-        },
-        {
-          "keyword": "한진칼 pricing power margin expansion",
-          "feed": "ko",
-          "count": 0
-        },
-        {
-          "keyword": "한진칼 판가 인상",
-          "feed": "ko",
-          "count": 20
-        },
-        {
-          "keyword": "한진칼 가격 인상 전가",
-          "feed": "ko",
-          "count": 12
-        }
-      ],
-      "providers_used": [
-        "google_news_rss"
-      ],
-      "errors": [],
-      "fetched_at": "2026-12-20T20:33:34.875149+00:00",
-      "articles": [
-        {
-          "title": "한진칼, 에어서울·진에어·에어부산 합병 관련 주주소통 창구 운영",
-          "source": "디지털투데이",
-          "publisher_domain": "digitaltoday.co.kr",
-          "published_at": "2026-11-13T08:00:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02VGdiQ1RCWlhnNEQwWVFDWGs0Q3d6SlVjTXdVUVpOUGNLdDFSMS1iUnZGbXI3TWx4VVhZYzdOQU43VFk2bXgxQXZnLVNmOXk0U2x1bW1ROHZkWWx6Z1o0YXk4UnVHekktd0hzUExKUm5YQWhqeV9XSDg0QQ?oc=5",
-          "url_is_google_redirect": true,
-          "snippet": "",
-          "provider": "google_news_rss",
-          "query": "한진칼 판가 인상",
-          "feed": "ko",
-          "importance_score": 17.6,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.01(37.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 17.6/100"
-        }
-      ]
-    },
-    "small:180640.KS:theme_bottleneck": {
-      "key": "small:180640.KS:theme_bottleneck",
-      "status": "partial",
-      "relevance_terms": [
-        "180640",
-        "한진칼"
-      ],
-      "dropped_irrelevant": 4,
-      "status_reason": "중복 제거 후 1건만 확보됨 (목표 5건)",
-      "found_count": 1,
-      "returned_count": 1,
-      "keywords": [
-        "한진칼 bottleneck supply chain",
-        "한진칼 sole supplier constraint",
-        "한진칼 공급 병목",
-        "한진칼 독점 공급"
-      ],
-      "queries": [
-        {
-          "keyword": "한진칼 bottleneck supply chain",
-          "feed": "ko",
-          "count": 0
-        },
-        {
-          "keyword": "한진칼 sole supplier constraint",
-          "feed": "ko",
-          "count": 0
-        },
-        {
-          "keyword": "한진칼 공급 병목",
-          "feed": "ko",
-          "count": 6
-        },
-        {
-          "keyword": "한진칼 독점 공급",
-          "feed": "ko",
-          "count": 21
-        }
-      ],
-      "providers_used": [
-        "google_news_rss"
-      ],
-      "errors": [],
-      "fetched_at": "2026-12-20T20:33:46.282889+00:00",
-      "articles": [
-        {
-          "title": "조원태, 호반의 한진칼 지분 확대에 “꿈꾸는 사람과 준비된 사람 있다”",
-          "source": "소셜밸류",
-          "publisher_domain": "socialvalue.kr",
-          "published_at": "2026-12-11T01:01:21+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JX3pTX0VlaWZxZndibl8wZUExTVFCZGJ6UVpCek43MUZxT2c1Y3BBcDQxMDNMYmNKbkpKYTRVRGQtZnFKNXM0SEFTNmRMeHJ2ZnBMRFpwZVktSVRhUnR3WFVsONIBbEFVX3lxTFA2OHN4RVlfOTlYS29vbXIySGxRSVlqV1lQb1huU0NNYS00TE5PMTJQV2czQlFWR1hzYmN6TW5BOWZ6NS0yMEh5V21OaGVHSXpVTzhPRm5LdGlFVUF1Q3JWX3pmY1lBOFFDeHFodQ?oc=5",
-          "url_is_google_redirect": true,
-          "snippet": "",
-          "provider": "google_news_rss",
-          "query": "한진칼 독점 공급",
-          "feed": "ko",
-          "importance_score": 23.9,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.26(9.8일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 23.9/100"
-        }
-      ]
     },
     "small:018260.KS:capacity_gap": {
       "key": "small:018260.KS:capacity_gap",
@@ -1543,7 +1315,7 @@
         "삼성에스디에스",
         "018260"
       ],
-      "dropped_irrelevant": 5,
+      "dropped_irrelevant": 4,
       "status_reason": "중복 제거 후 1건만 확보됨 (목표 5건)",
       "found_count": 1,
       "returned_count": 1,
@@ -1579,7 +1351,7 @@
         "google_news_rss"
       ],
       "errors": [],
-      "fetched_at": "2026-12-20T20:33:58.597171+00:00",
+      "fetched_at": "2026-12-21T23:30:24.159505+00:00",
       "articles": [
         {
           "title": "삼성SDI·삼성에스디에스·SK가스",
@@ -1593,7 +1365,7 @@
           "query": "삼성에스디에스 증설 가동",
           "feed": "ko",
           "importance_score": 31.6,
-          "importance_basis": "매체티어 0.60(edaily.co.kr)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.00(43.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 31.6/100"
+          "importance_basis": "매체티어 0.60(edaily.co.kr)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.00(44.6일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 31.6/100"
         }
       ]
     },
@@ -1604,7 +1376,7 @@
         "삼성에스디에스",
         "018260"
       ],
-      "dropped_irrelevant": 9,
+      "dropped_irrelevant": 7,
       "status_reason": "중복 제거 후 1건만 확보됨 (목표 5건)",
       "found_count": 1,
       "returned_count": 1,
@@ -1640,7 +1412,7 @@
         "google_news_rss"
       ],
       "errors": [],
-      "fetched_at": "2026-12-20T20:34:10.524910+00:00",
+      "fetched_at": "2026-12-21T23:30:36.413029+00:00",
       "articles": [
         {
           "title": "삼성증권, 12월 첫째주 삼성에스디에스 등 6종목 매수 추천",
@@ -1653,8 +1425,8 @@
           "provider": "google_news_rss",
           "query": "삼성에스디에스 장기 공급계약 체결",
           "feed": "ko",
-          "importance_score": 20.8,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.13(14.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 20.8/100"
+          "importance_score": 20.4,
+          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.11(15.6일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 20.4/100"
         }
       ]
     },
@@ -1665,7 +1437,7 @@
         "삼성에스디에스",
         "018260"
       ],
-      "dropped_irrelevant": 11,
+      "dropped_irrelevant": 8,
       "status_reason": null,
       "found_count": 6,
       "returned_count": 5,
@@ -1701,7 +1473,7 @@
         "google_news_rss"
       ],
       "errors": [],
-      "fetched_at": "2026-12-20T20:34:22.296069+00:00",
+      "fetched_at": "2026-12-21T23:30:58.292861+00:00",
       "articles": [
         {
           "title": "삼성에스디에스·대덕전자·OCI홀딩스",
@@ -1714,8 +1486,8 @@
           "provider": "google_news_rss",
           "query": "삼성에스디에스 판가 인상",
           "feed": "ko",
-          "importance_score": 37.5,
-          "importance_basis": "매체티어 0.60(edaily.co.kr)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.10(16.3일 경과)×0.25 + 동일사안 보도 2건→0.34×0.10 = 37.5/100"
+          "importance_score": 37.1,
+          "importance_basis": "매체티어 0.60(edaily.co.kr)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.09(17.4일 경과)×0.25 + 동일사안 보도 2건→0.34×0.10 = 37.1/100"
         },
         {
           "title": "삼성에스디에스·대덕전자·OCI홀딩스[하나證 주간추천주]",
@@ -1728,8 +1500,8 @@
           "provider": "google_news_rss",
           "query": "삼성에스디에스 판가 인상",
           "feed": "ko",
-          "importance_score": 37.5,
-          "importance_basis": "매체티어 0.60(edaily.co.kr)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.10(16.3일 경과)×0.25 + 동일사안 보도 2건→0.34×0.10 = 37.5/100"
+          "importance_score": 37.1,
+          "importance_basis": "매체티어 0.60(edaily.co.kr)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.09(17.4일 경과)×0.25 + 동일사안 보도 2건→0.34×0.10 = 37.1/100"
         },
         {
           "title": "삼성에스디에스 | AI 데이터센터 800MW 확장과 양자내성암호 전환, 2027년 보안·클라우드 성장 본격화",
@@ -1742,8 +1514,8 @@
           "provider": "google_news_rss",
           "query": "삼성에스디에스 판가 인상",
           "feed": "ko",
-          "importance_score": 35.0,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.70(2.6일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 35.0/100"
+          "importance_score": 32.5,
+          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.60(3.7일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 32.5/100"
         },
         {
           "title": "삼성에스디에스 | AI 데이터센터 800MW 확대, 보안·클라우드가 2027년 성장 견인",
@@ -1756,8 +1528,8 @@
           "provider": "google_news_rss",
           "query": "삼성에스디에스 판가 인상",
           "feed": "ko",
-          "importance_score": 23.3,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.23(10.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 23.3/100"
+          "importance_score": 22.5,
+          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.20(11.6일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 22.5/100"
         },
         {
           "title": "삼성에스디에스 강남이 상무, 보통주 10주 보유…취득단가 176,520원",
@@ -1770,8 +1542,8 @@
           "provider": "google_news_rss",
           "query": "삼성에스디에스 판가 인상",
           "feed": "ko",
-          "importance_score": 18.5,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.04(23.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 18.5/100"
+          "importance_score": 18.3,
+          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.03(24.6일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 18.3/100"
         }
       ]
     },
@@ -1818,15 +1590,229 @@
         "google_news_rss"
       ],
       "errors": [],
-      "fetched_at": "2026-12-20T20:34:34.300101+00:00",
+      "fetched_at": "2026-12-21T23:31:10.258289+00:00",
       "articles": []
+    },
+    "small:180640.KS:capacity_gap": {
+      "key": "small:180640.KS:capacity_gap",
+      "status": "no_results",
+      "relevance_terms": [
+        "180640",
+        "한진칼"
+      ],
+      "dropped_irrelevant": 4,
+      "status_reason": "검색은 수행됐으나 조건(최근 45일 이내)에 맞는 기사가 없습니다.",
+      "found_count": 0,
+      "returned_count": 0,
+      "keywords": [
+        "한진칼 capacity expansion sold out",
+        "한진칼 supply shortage easing",
+        "한진칼 캐파 부족 해소",
+        "한진칼 증설 가동"
+      ],
+      "queries": [
+        {
+          "keyword": "한진칼 capacity expansion sold out",
+          "feed": "ko",
+          "count": 0
+        },
+        {
+          "keyword": "한진칼 supply shortage easing",
+          "feed": "ko",
+          "count": 0
+        },
+        {
+          "keyword": "한진칼 캐파 부족 해소",
+          "feed": "ko",
+          "count": 0
+        },
+        {
+          "keyword": "한진칼 증설 가동",
+          "feed": "ko",
+          "count": 10
+        }
+      ],
+      "providers_used": [
+        "google_news_rss"
+      ],
+      "errors": [],
+      "fetched_at": "2026-12-21T23:31:21.798873+00:00",
+      "articles": []
+    },
+    "small:180640.KS:supply_locked": {
+      "key": "small:180640.KS:supply_locked",
+      "status": "no_results",
+      "relevance_terms": [
+        "180640",
+        "한진칼"
+      ],
+      "dropped_irrelevant": 8,
+      "status_reason": "검색은 수행됐으나 조건(최근 45일 이내)에 맞는 기사가 없습니다.",
+      "found_count": 0,
+      "returned_count": 0,
+      "keywords": [
+        "한진칼 long term supply agreement",
+        "한진칼 capex completion customer commitment",
+        "한진칼 장기 공급계약 체결",
+        "한진칼 증설 완료"
+      ],
+      "queries": [
+        {
+          "keyword": "한진칼 long term supply agreement",
+          "feed": "ko",
+          "count": 7
+        },
+        {
+          "keyword": "한진칼 capex completion customer commitment",
+          "feed": "ko",
+          "count": 0
+        },
+        {
+          "keyword": "한진칼 장기 공급계약 체결",
+          "feed": "ko",
+          "count": 25
+        },
+        {
+          "keyword": "한진칼 증설 완료",
+          "feed": "ko",
+          "count": 6
+        }
+      ],
+      "providers_used": [
+        "google_news_rss"
+      ],
+      "errors": [],
+      "fetched_at": "2026-12-21T23:32:01.237910+00:00",
+      "articles": []
+    },
+    "small:180640.KS:pricing_power": {
+      "key": "small:180640.KS:pricing_power",
+      "status": "partial",
+      "relevance_terms": [
+        "180640",
+        "한진칼"
+      ],
+      "dropped_irrelevant": 3,
+      "status_reason": "중복 제거 후 1건만 확보됨 (목표 5건)",
+      "found_count": 1,
+      "returned_count": 1,
+      "keywords": [
+        "한진칼 price increase announcement",
+        "한진칼 pricing power margin expansion",
+        "한진칼 판가 인상",
+        "한진칼 가격 인상 전가"
+      ],
+      "queries": [
+        {
+          "keyword": "한진칼 price increase announcement",
+          "feed": "ko",
+          "count": 0
+        },
+        {
+          "keyword": "한진칼 pricing power margin expansion",
+          "feed": "ko",
+          "count": 0
+        },
+        {
+          "keyword": "한진칼 판가 인상",
+          "feed": "ko",
+          "count": 14
+        },
+        {
+          "keyword": "한진칼 가격 인상 전가",
+          "feed": "ko",
+          "count": 12
+        }
+      ],
+      "providers_used": [
+        "google_news_rss"
+      ],
+      "errors": [],
+      "fetched_at": "2026-12-21T23:32:13.380867+00:00",
+      "articles": [
+        {
+          "title": "한진칼, 에어서울·진에어·에어부산 합병 관련 주주소통 창구 운영",
+          "source": "디지털투데이",
+          "publisher_domain": "digitaltoday.co.kr",
+          "published_at": "2026-11-13T08:00:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02VGdiQ1RCWlhnNEQwWVFDWGs0Q3d6SlVjTXdVUVpOUGNLdDFSMS1iUnZGbXI3TWx4VVhZYzdOQU43VFk2bXgxQXZnLVNmOXk0U2x1bW1ROHZkWWx6Z1o0YXk4UnVHekktd0hzUExKUm5YQWhqeV9XSDg0QQ?oc=5",
+          "url_is_google_redirect": true,
+          "snippet": "",
+          "provider": "google_news_rss",
+          "query": "한진칼 판가 인상",
+          "feed": "ko",
+          "importance_score": 17.6,
+          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.00(38.6일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 17.6/100"
+        }
+      ]
+    },
+    "small:180640.KS:theme_bottleneck": {
+      "key": "small:180640.KS:theme_bottleneck",
+      "status": "partial",
+      "relevance_terms": [
+        "180640",
+        "한진칼"
+      ],
+      "dropped_irrelevant": 5,
+      "status_reason": "중복 제거 후 1건만 확보됨 (목표 5건)",
+      "found_count": 1,
+      "returned_count": 1,
+      "keywords": [
+        "한진칼 bottleneck supply chain",
+        "한진칼 sole supplier constraint",
+        "한진칼 공급 병목",
+        "한진칼 독점 공급"
+      ],
+      "queries": [
+        {
+          "keyword": "한진칼 bottleneck supply chain",
+          "feed": "ko",
+          "count": 0
+        },
+        {
+          "keyword": "한진칼 sole supplier constraint",
+          "feed": "ko",
+          "count": 0
+        },
+        {
+          "keyword": "한진칼 공급 병목",
+          "feed": "ko",
+          "count": 5
+        },
+        {
+          "keyword": "한진칼 독점 공급",
+          "feed": "ko",
+          "count": 20
+        }
+      ],
+      "providers_used": [
+        "google_news_rss"
+      ],
+      "errors": [],
+      "fetched_at": "2026-12-21T23:32:25.196161+00:00",
+      "articles": [
+        {
+          "title": "조원태, 호반의 한진칼 지분 확대에 “꿈꾸는 사람과 준비된 사람 있다”",
+          "source": "소셜밸류",
+          "publisher_domain": "socialvalue.kr",
+          "published_at": "2026-12-11T01:01:21+00:00",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JX3pTX0VlaWZxZndibl8wZUExTVFCZGJ6UVpCek43MUZxT2c1Y3BBcDQxMDNMYmNKbkpKYTRVRGQtZnFKNXM0SEFTNmRMeHJ2ZnBMRFpwZVktSVRhUnR3WFVsONIBbEFVX3lxTFA2OHN4RVlfOTlYS29vbXIySGxRSVlqV1lQb1huU0NNYS00TE5PMTJQV2czQlFWR1hzYmN6TW5BOWZ6NS0yMEh5V21OaGVHSXpVTzhPRm5LdGlFVUF1Q3JWX3pmY1lBOFFDeHFodQ?oc=5",
+          "url_is_google_redirect": true,
+          "snippet": "",
+          "provider": "google_news_rss",
+          "query": "한진칼 독점 공급",
+          "feed": "ko",
+          "importance_score": 23.0,
+          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.22(10.9일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 23.0/100"
+        }
+      ]
     },
     "small:064400.KS:capacity_gap": {
       "key": "small:064400.KS:capacity_gap",
       "status": "partial",
       "relevance_terms": [
-        "LG씨엔에스",
-        "064400"
+        "064400",
+        "LG씨엔에스"
       ],
       "dropped_irrelevant": 0,
       "status_reason": "중복 제거 후 1건만 확보됨 (목표 5건)",
@@ -1864,7 +1850,7 @@
         "google_news_rss"
       ],
       "errors": [],
-      "fetched_at": "2026-12-20T20:34:46.336917+00:00",
+      "fetched_at": "2026-12-21T23:32:37.050368+00:00",
       "articles": [
         {
           "title": "대신증권 \"LG씨엔에스, 보안 투자 확대 기대\"…목표주가 상향",
@@ -1877,8 +1863,8 @@
           "provider": "google_news_rss",
           "query": "LG씨엔에스 증설 가동",
           "feed": "ko",
-          "importance_score": 60.8,
-          "importance_basis": "매체티어 1.00(yna.co.kr)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.23(10.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 60.8/100"
+          "importance_score": 60.0,
+          "importance_basis": "매체티어 1.00(yna.co.kr)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.20(11.6일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 60.0/100"
         }
       ]
     },
@@ -1886,10 +1872,10 @@
       "key": "small:064400.KS:supply_locked",
       "status": "no_results",
       "relevance_terms": [
-        "LG씨엔에스",
-        "064400"
+        "064400",
+        "LG씨엔에스"
       ],
-      "dropped_irrelevant": 5,
+      "dropped_irrelevant": 7,
       "status_reason": "검색은 수행됐으나 조건(최근 45일 이내)에 맞는 기사가 없습니다.",
       "found_count": 0,
       "returned_count": 0,
@@ -1903,7 +1889,7 @@
         {
           "keyword": "LG씨엔에스 long term supply agreement",
           "feed": "ko",
-          "count": 6
+          "count": 7
         },
         {
           "keyword": "LG씨엔에스 capex completion customer commitment",
@@ -1918,24 +1904,24 @@
         {
           "keyword": "LG씨엔에스 증설 완료",
           "feed": "ko",
-          "count": 6
+          "count": 7
         }
       ],
       "providers_used": [
         "google_news_rss"
       ],
       "errors": [],
-      "fetched_at": "2026-12-20T20:34:57.765964+00:00",
+      "fetched_at": "2026-12-21T23:32:48.998650+00:00",
       "articles": []
     },
     "small:064400.KS:pricing_power": {
       "key": "small:064400.KS:pricing_power",
       "status": "no_results",
       "relevance_terms": [
-        "LG씨엔에스",
-        "064400"
+        "064400",
+        "LG씨엔에스"
       ],
-      "dropped_irrelevant": 3,
+      "dropped_irrelevant": 4,
       "status_reason": "검색은 수행됐으나 조건(최근 45일 이내)에 맞는 기사가 없습니다.",
       "found_count": 0,
       "returned_count": 0,
@@ -1959,29 +1945,29 @@
         {
           "keyword": "LG씨엔에스 판가 인상",
           "feed": "ko",
-          "count": 21
+          "count": 23
         },
         {
           "keyword": "LG씨엔에스 가격 인상 전가",
           "feed": "ko",
-          "count": 5
+          "count": 8
         }
       ],
       "providers_used": [
         "google_news_rss"
       ],
       "errors": [],
-      "fetched_at": "2026-12-20T20:35:10.131598+00:00",
+      "fetched_at": "2026-12-21T23:33:01.143415+00:00",
       "articles": []
     },
     "small:064400.KS:theme_bottleneck": {
       "key": "small:064400.KS:theme_bottleneck",
       "status": "partial",
       "relevance_terms": [
-        "LG씨엔에스",
-        "064400"
+        "064400",
+        "LG씨엔에스"
       ],
-      "dropped_irrelevant": 5,
+      "dropped_irrelevant": 6,
       "status_reason": "중복 제거 후 1건만 확보됨 (목표 5건)",
       "found_count": 1,
       "returned_count": 1,
@@ -2005,7 +1991,7 @@
         {
           "keyword": "LG씨엔에스 공급 병목",
           "feed": "ko",
-          "count": 18
+          "count": 19
         },
         {
           "keyword": "LG씨엔에스 독점 공급",
@@ -2017,7 +2003,7 @@
         "google_news_rss"
       ],
       "errors": [],
-      "fetched_at": "2026-12-20T20:35:21.274814+00:00",
+      "fetched_at": "2026-12-21T23:33:13.243718+00:00",
       "articles": [
         {
           "title": "[여의도 투자본부 2부] 지니언스 vs 엑시콘 vs LG씨엔에스 vs 이수스페셜티케미컬",
@@ -2031,320 +2017,221 @@
           "query": "LG씨엔에스 독점 공급",
           "feed": "ko",
           "importance_score": 25.1,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.00(41.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 25.1/100"
+          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.00(42.6일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 25.1/100"
         }
       ]
     },
-    "small:000500.KS:capacity_gap": {
-      "key": "small:000500.KS:capacity_gap",
+    "small:307950.KS:capacity_gap": {
+      "key": "small:307950.KS:capacity_gap",
+      "status": "no_results",
+      "relevance_terms": [
+        "현대오토에버",
+        "307950"
+      ],
+      "dropped_irrelevant": 1,
+      "status_reason": "검색은 수행됐으나 조건(최근 45일 이내)에 맞는 기사가 없습니다.",
+      "found_count": 0,
+      "returned_count": 0,
+      "keywords": [
+        "현대오토에버 capacity expansion sold out",
+        "현대오토에버 supply shortage easing",
+        "현대오토에버 캐파 부족 해소",
+        "현대오토에버 증설 가동"
+      ],
+      "queries": [
+        {
+          "keyword": "현대오토에버 capacity expansion sold out",
+          "feed": "ko",
+          "count": 0
+        },
+        {
+          "keyword": "현대오토에버 supply shortage easing",
+          "feed": "ko",
+          "count": 0
+        },
+        {
+          "keyword": "현대오토에버 캐파 부족 해소",
+          "feed": "ko",
+          "count": 0
+        },
+        {
+          "keyword": "현대오토에버 증설 가동",
+          "feed": "ko",
+          "count": 7
+        }
+      ],
+      "providers_used": [
+        "google_news_rss"
+      ],
+      "errors": [],
+      "fetched_at": "2026-12-21T23:33:25.337303+00:00",
+      "articles": []
+    },
+    "small:307950.KS:supply_locked": {
+      "key": "small:307950.KS:supply_locked",
+      "status": "no_results",
+      "relevance_terms": [
+        "현대오토에버",
+        "307950"
+      ],
+      "dropped_irrelevant": 5,
+      "status_reason": "검색은 수행됐으나 조건(최근 45일 이내)에 맞는 기사가 없습니다.",
+      "found_count": 0,
+      "returned_count": 0,
+      "keywords": [
+        "현대오토에버 long term supply agreement",
+        "현대오토에버 capex completion customer commitment",
+        "현대오토에버 장기 공급계약 체결",
+        "현대오토에버 증설 완료"
+      ],
+      "queries": [
+        {
+          "keyword": "현대오토에버 long term supply agreement",
+          "feed": "ko",
+          "count": 0
+        },
+        {
+          "keyword": "현대오토에버 capex completion customer commitment",
+          "feed": "ko",
+          "count": 0
+        },
+        {
+          "keyword": "현대오토에버 장기 공급계약 체결",
+          "feed": "ko",
+          "count": 25
+        },
+        {
+          "keyword": "현대오토에버 증설 완료",
+          "feed": "ko",
+          "count": 9
+        }
+      ],
+      "providers_used": [
+        "google_news_rss"
+      ],
+      "errors": [],
+      "fetched_at": "2026-12-21T23:33:36.946157+00:00",
+      "articles": []
+    },
+    "small:307950.KS:pricing_power": {
+      "key": "small:307950.KS:pricing_power",
       "status": "partial",
       "relevance_terms": [
-        "000500",
-        "가온전선"
+        "현대오토에버",
+        "307950"
       ],
       "dropped_irrelevant": 3,
       "status_reason": "중복 제거 후 1건만 확보됨 (목표 5건)",
       "found_count": 1,
       "returned_count": 1,
       "keywords": [
-        "가온전선 capacity expansion sold out",
-        "가온전선 supply shortage easing",
-        "가온전선 캐파 부족 해소",
-        "가온전선 증설 가동"
+        "현대오토에버 price increase announcement",
+        "현대오토에버 pricing power margin expansion",
+        "현대오토에버 판가 인상",
+        "현대오토에버 가격 인상 전가"
       ],
       "queries": [
         {
-          "keyword": "가온전선 capacity expansion sold out",
+          "keyword": "현대오토에버 price increase announcement",
           "feed": "ko",
           "count": 0
         },
         {
-          "keyword": "가온전선 supply shortage easing",
+          "keyword": "현대오토에버 pricing power margin expansion",
           "feed": "ko",
           "count": 0
         },
         {
-          "keyword": "가온전선 캐파 부족 해소",
+          "keyword": "현대오토에버 판가 인상",
           "feed": "ko",
-          "count": 0
+          "count": 21
         },
         {
-          "keyword": "가온전선 증설 가동",
+          "keyword": "현대오토에버 가격 인상 전가",
           "feed": "ko",
-          "count": 25
+          "count": 5
         }
       ],
       "providers_used": [
         "google_news_rss"
       ],
       "errors": [],
-      "fetched_at": "2026-12-20T20:35:33.185627+00:00",
+      "fetched_at": "2026-12-21T23:33:48.683796+00:00",
       "articles": [
         {
-          "title": "트럼프, 빅테크에 전력망 청구서 252조 원 넘겼다…가온전선·효성중공업 수주 판도 변화",
-          "source": "글로벌이코노믹",
-          "publisher_domain": "g-enews.com",
-          "published_at": "2026-12-05T08:00:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMXQ0VGNCNXVHZC1CU2pyaVlzaGhxd3pfU0JHTU5RM2pCYlNWbFBGVkw2N080TkV3ekZWOUJJempROExfQVAxREVnVlV6MEhIT2cwZldUZk1FTWYzdjRPSFRXZFhyOV8wNDN5ZlhzZlRlZ0RTdGEyQlpyYUpFSmZUallR?oc=5",
+          "title": "현대오토에버, 매출 16% 늘었지만 이익 제자리…그룹 의존 과제",
+          "source": "뉴스웍스",
+          "publisher_domain": "newsworks.co.kr",
+          "published_at": "2026-11-30T08:00:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xTHIxSXF3cU5wVGoydkZfZzlvUF9KUW9nb3hxb1BQMWlkVjdsaTR2aExENGxRSm5CQlRlcFZ2OUVYSDhXR2NTeG5IMlVZSU9jTFlPdXA3bm9aRXUyZjZpM2hSV3M4blpOQUxCZVZXc9IBc0FVX3lxTE9aMmNmMG1xbjNkaFZ1ZGpWSXBZRzVNWXY2aGkxTXhkcF9rRkxBVy1nWUZFWjhkem1PZDJKOHdrNnU5VlJvVWtWRldaQnZWZlZIcnlfV3JJVk0yY2Rpb2dDb3FyUFdSbE1JeFAxTTNCd1lmSVk?oc=5",
           "url_is_google_redirect": true,
           "snippet": "",
           "provider": "google_news_rss",
-          "query": "가온전선 증설 가동",
+          "query": "현대오토에버 판가 인상",
           "feed": "ko",
-          "importance_score": 20.4,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.12(15.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 20.4/100"
+          "importance_score": 18.7,
+          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.05(21.6일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 18.7/100"
         }
       ]
     },
-    "small:000500.KS:supply_locked": {
-      "key": "small:000500.KS:supply_locked",
-      "status": "ok",
-      "relevance_terms": [
-        "000500",
-        "가온전선"
-      ],
-      "dropped_irrelevant": 2,
-      "status_reason": null,
-      "found_count": 12,
-      "returned_count": 5,
-      "keywords": [
-        "가온전선 long term supply agreement",
-        "가온전선 capex completion customer commitment",
-        "가온전선 장기 공급계약 체결",
-        "가온전선 증설 완료"
-      ],
-      "queries": [
-        {
-          "keyword": "가온전선 long term supply agreement",
-          "feed": "ko",
-          "count": 0
-        },
-        {
-          "keyword": "가온전선 capex completion customer commitment",
-          "feed": "ko",
-          "count": 0
-        },
-        {
-          "keyword": "가온전선 장기 공급계약 체결",
-          "feed": "ko",
-          "count": 25
-        },
-        {
-          "keyword": "가온전선 증설 완료",
-          "feed": "ko",
-          "count": 25
-        }
-      ],
-      "providers_used": [
-        "google_news_rss"
-      ],
-      "errors": [],
-      "fetched_at": "2026-12-20T20:35:45.323907+00:00",
-      "articles": [
-        {
-          "title": "가온전선, 美 AIDC에 1300억 규모 배전설비 공급",
-          "source": "서울경제",
-          "publisher_domain": "sedaily.com",
-          "published_at": "2026-12-09T08:00:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RWDE2bFVWc3dJaFdqQTluX3M4SldEUHAxZ1pHOGktLXMzeTE1QVRjd3F5clUtbVJ1YU5wc0RoaDlvTHF5aDctcHd6Z29MVzJ2a3fSAVNBVV95cUxPUy1LY21NblNoaVZDdHkzbVpueEZjczBBZUYzMXRrUk41STc5NjF5MEJ1bmFtZW9WYWsteXNPQy1qdmtnMWJXeDhzdDZyWVFXYU5JVQ?oc=5",
-          "url_is_google_redirect": true,
-          "snippet": "",
-          "provider": "google_news_rss",
-          "query": "가온전선 장기 공급계약 체결",
-          "feed": "ko",
-          "importance_score": 44.6,
-          "importance_basis": "매체티어 0.80(sedaily.com)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.20(11.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 44.6/100"
-        },
-        {
-          "title": "가온전선 美 LSCUS, 빅테크 발주 급증..내년 매출 목표 2조로 상향",
-          "source": "파이낸셜뉴스",
-          "publisher_domain": "fnnews.com",
-          "published_at": "2026-11-24T08:00:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0enVHa1dPYUtxbWFlVHNvZzhjUTFXOV9XazhBOXkxUXJhT2dPTUEwVDl1al9EMVBzald3dWR1NU04NGpwVlhxOXROdnJDamdvbzVlQmt5SGhSQQ?oc=5",
-          "url_is_google_redirect": true,
-          "snippet": "",
-          "provider": "google_news_rss",
-          "query": "가온전선 장기 공급계약 체결",
-          "feed": "ko",
-          "importance_score": 32.1,
-          "importance_basis": "매체티어 0.60(fnnews.com)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.03(26.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 32.1/100"
-        },
-        {
-          "title": "가온전선 美 자회사 LSCUS, 수주급증에 내년 매출 목표 2兆로 상향",
-          "source": "블로터",
-          "publisher_domain": "bloter.net",
-          "published_at": "2026-12-14T02:13:53+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94VVJRUEtQNWNFS3pqN3llcnhzTU0zQXJ6SXktZ3dhLU1wRHBPZWZqaUN2Zy1Td0VraXRVN1JrblZ6M3NGMEVSLVdwcUE3LU9HcU1ZdmtmNjc1ZFZPbms4N3NSYmZOVWtR0gFsQVVfeXFMUElkbjB5cXowVlF4QnpGV1N2bk5wNGdDMDJJcjdCbGZmTXgwUDhEenZsRHM4Q3pIbmQ2b05tZVdUOGlJcGNYc3FTWFJORThYVkFMNHdCYWNPX09Ob01MeHd3ekNITFlvajZWOU9M?oc=5",
-          "url_is_google_redirect": true,
-          "snippet": "",
-          "provider": "google_news_rss",
-          "query": "가온전선 장기 공급계약 체결",
-          "feed": "ko",
-          "importance_score": 27.3,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.39(6.8일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 27.3/100"
-        },
-        {
-          "title": "가온전선, 美 초대형 AI 데이터센터에 1340억원 버스덕트 공급…역대 최대 단일 수주",
-          "source": "퍼블릭뉴스통신",
-          "publisher_domain": "ttlnews.com",
-          "published_at": "2026-12-10T08:15:41+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlb21XZi05MXZVRlhjdDJMM2lNZ2dxYlZOeXhpMTVLdlFKWEFmajAzcmZhUkJBT3c0bFA2blNkRGcxc2ZhLUloTEpqZmRMVlZpSEdyZTB0cHV4ck1pTURCcVFnYXNDY1kxWGc?oc=5",
-          "url_is_google_redirect": true,
-          "snippet": "",
-          "provider": "google_news_rss",
-          "query": "가온전선 장기 공급계약 체결",
-          "feed": "ko",
-          "importance_score": 26.7,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.23(10.5일 경과)×0.25 + 동일사안 보도 2건→0.34×0.10 = 26.7/100"
-        },
-        {
-          "title": "가온전선, 美 초대형 AI 데이터센터에 1340억원 규모 버스덕트 공급",
-          "source": "비즈니스플러스",
-          "publisher_domain": "businessplus.kr",
-          "published_at": "2026-12-09T00:28:35+00:00",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOMW95eEJFQWk4N3oyeEpMaFloUzIwTjNHLUlqaEVjNEpVblFvSGtOVmJpMXhOVzVrRHE4encyNWIwcy1oNklJMm54T2YwNm4xSnVuQ0FwVDF5UXlkaGZkcDBXcUdkRC1lVVJadmxCRQ?oc=5",
-          "url_is_google_redirect": true,
-          "snippet": "",
-          "provider": "google_news_rss",
-          "query": "가온전선 장기 공급계약 체결",
-          "feed": "ko",
-          "importance_score": 25.7,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.19(11.8일 경과)×0.25 + 동일사안 보도 2건→0.34×0.10 = 25.7/100"
-        }
-      ]
-    },
-    "small:000500.KS:pricing_power": {
-      "key": "small:000500.KS:pricing_power",
-      "status": "no_results",
-      "relevance_terms": [
-        "000500",
-        "가온전선"
-      ],
-      "dropped_irrelevant": 3,
-      "status_reason": "검색은 수행됐으나 조건(최근 45일 이내)에 맞는 기사가 없습니다.",
-      "found_count": 0,
-      "returned_count": 0,
-      "keywords": [
-        "가온전선 price increase announcement",
-        "가온전선 pricing power margin expansion",
-        "가온전선 판가 인상",
-        "가온전선 가격 인상 전가"
-      ],
-      "queries": [
-        {
-          "keyword": "가온전선 price increase announcement",
-          "feed": "ko",
-          "count": 0
-        },
-        {
-          "keyword": "가온전선 pricing power margin expansion",
-          "feed": "ko",
-          "count": 0
-        },
-        {
-          "keyword": "가온전선 판가 인상",
-          "feed": "ko",
-          "count": 13
-        },
-        {
-          "keyword": "가온전선 가격 인상 전가",
-          "feed": "ko",
-          "count": 10
-        }
-      ],
-      "providers_used": [
-        "google_news_rss"
-      ],
-      "errors": [],
-      "fetched_at": "2026-12-20T20:35:57.355691+00:00",
-      "articles": []
-    },
-    "small:000500.KS:theme_bottleneck": {
-      "key": "small:000500.KS:theme_bottleneck",
+    "small:307950.KS:theme_bottleneck": {
+      "key": "small:307950.KS:theme_bottleneck",
       "status": "partial",
       "relevance_terms": [
-        "000500",
-        "가온전선"
+        "현대오토에버",
+        "307950"
       ],
-      "dropped_irrelevant": 3,
-      "status_reason": "중복 제거 후 3건만 확보됨 (목표 5건)",
-      "found_count": 3,
-      "returned_count": 3,
+      "dropped_irrelevant": 2,
+      "status_reason": "중복 제거 후 1건만 확보됨 (목표 5건)",
+      "found_count": 1,
+      "returned_count": 1,
       "keywords": [
-        "가온전선 bottleneck supply chain",
-        "가온전선 sole supplier constraint",
-        "가온전선 공급 병목",
-        "가온전선 독점 공급"
+        "현대오토에버 bottleneck supply chain",
+        "현대오토에버 sole supplier constraint",
+        "현대오토에버 공급 병목",
+        "현대오토에버 독점 공급"
       ],
       "queries": [
         {
-          "keyword": "가온전선 bottleneck supply chain",
+          "keyword": "현대오토에버 bottleneck supply chain",
           "feed": "ko",
           "count": 0
         },
         {
-          "keyword": "가온전선 sole supplier constraint",
+          "keyword": "현대오토에버 sole supplier constraint",
           "feed": "ko",
           "count": 0
         },
         {
-          "keyword": "가온전선 공급 병목",
+          "keyword": "현대오토에버 공급 병목",
           "feed": "ko",
-          "count": 25
+          "count": 3
         },
         {
-          "keyword": "가온전선 독점 공급",
+          "keyword": "현대오토에버 독점 공급",
           "feed": "ko",
-          "count": 25
+          "count": 20
         }
       ],
       "providers_used": [
         "google_news_rss"
       ],
       "errors": [],
-      "fetched_at": "2026-12-20T20:36:18.699611+00:00",
+      "fetched_at": "2026-12-21T23:34:00.119812+00:00",
       "articles": [
         {
-          "title": "[LS] LS머트리얼즈, 750억원 규모 울트라캐패시터 첫 출하…가온전선, 540억원 규모 배전케이블 공급",
-          "source": "웹이코노미",
-          "publisher_domain": "webeconomy.co.kr",
-          "published_at": "2026-12-14T23:59:27+00:00",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CUUVfVUh5eXB0TVlWbk5XRDVzUmwzZm15QVh6bldkYXBMZzFWTUp1ZmpveGxGRTc1RnNGa3hYbVdnSW9ZcUU4RzU0aF9UMEJlN2ljWjQtSUdndy1Cbmp1RWdGblV4empMTnhlSUpqU1FQQQ?oc=5",
+          "title": "현대오토에버, GPUaaS 사업 본격화 기대",
+          "source": "알파경제",
+          "publisher_domain": "alphabiz.co.kr",
+          "published_at": "2026-12-10T01:57:16+00:00",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90T2NnWk1sSklYajBQQW9EVmh6cmRnTm9PeWVkem1WbDgwMFB2dmM2VG01TmhqcUdOOUx3dEdqSHgySF83MVh0TFpyeUVBS18zRGdjdUNPRHhJVzZxVEhPM3VjZktRbFBDUVkwc2p3?oc=5",
           "url_is_google_redirect": true,
           "snippet": "",
           "provider": "google_news_rss",
-          "query": "가온전선 독점 공급",
+          "query": "현대오토에버 공급 병목",
           "feed": "ko",
-          "importance_score": 36.1,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.44(5.9일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 36.1/100"
-        },
-        {
-          "title": "가온전선, 美 AI 데이터센터에 1340억원 버스덕트 공급",
-          "source": "디지털데일리",
-          "publisher_domain": "ddaily.co.kr",
-          "published_at": "2026-12-09T08:00:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YNkwwY1pVUnp5MmxucFl2VlRPd1JyWWNUT1F6OFhuVXUzeC01UWNobVpwZDRfS0o2LTdzQ3Y4ZWQ2a09pV0lSeGZHSEozNmFERmxuMTByek9pUkJsVHV4Z0tNckQ?oc=5",
-          "url_is_google_redirect": true,
-          "snippet": "",
-          "provider": "google_news_rss",
-          "query": "가온전선 독점 공급",
-          "feed": "ko",
-          "importance_score": 30.1,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.20(11.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 30.1/100"
-        },
-        {
-          "title": "가온전선 재생에너지 전력망 사업 키운다 : 새만금 수상태양광 발전단지 초고압케이블 공급·시공 맡아",
-          "source": "허프포스트코리아",
-          "publisher_domain": "huffingtonpost.kr",
-          "published_at": "2026-11-06T08:00:00+00:00",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE95eEFva0VlSlRLYlZMcXQ1MEFhU2tfZ0paUUJNVTg5ZFlxOHV6T1ZXWWtBdGYwbDAxLWRpcW1ZYTg5a3ZRMWw2MDlac1l1b2JxbFgybkYzSQ?oc=5",
-          "url_is_google_redirect": true,
-          "snippet": "",
-          "provider": "google_news_rss",
-          "query": "가온전선 독점 공급",
-          "feed": "ko",
-          "importance_score": 25.1,
-          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 2개→0.60×0.25 + 최신성 0.00(44.5일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 25.1/100"
+          "importance_score": 22.3,
+          "importance_basis": "매체티어 0.25(미등록 매체)×0.40 + 키워드적중 1개→0.30×0.25 + 최신성 0.19(11.9일 경과)×0.25 + 동일사안 보도 1건→0.00×0.10 = 22.3/100"
         }
       ]
     }
