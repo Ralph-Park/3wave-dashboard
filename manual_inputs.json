@@ -4,7 +4,7 @@
     "manual_scores": "지표 key → { score: -2..2 정수 또는 null, basis: 근거 텍스트, evidence_url: 근거 기사 URL, entered_at: YYYY-MM-DD }",
     "small_wave_candidates": "종목 배열. conditions 의 4개 항목은 true / false / null."
   },
-  "updated_at": "2026-12-24T21:50:25.492492+00:00",
+  "updated_at": "2026-12-27T21:16:49.312415+00:00",
   "manual_scores": {},
   "small_wave_candidates": [
     {
@@ -16,7 +16,7 @@
       "auto_selected": true,
       "rs_score": 93.2,
       "rank": 1,
-      "selected_at": "2026-12-24",
+      "selected_at": "2026-12-27",
       "conditions": {
         "capacity_gap": {
           "value": null,
@@ -53,7 +53,7 @@
       "auto_selected": true,
       "rs_score": 90.0,
       "rank": 2,
-      "selected_at": "2026-12-24",
+      "selected_at": "2026-12-27",
       "conditions": {
         "capacity_gap": {
           "value": null,
@@ -90,7 +90,7 @@
       "auto_selected": true,
       "rs_score": 85.5,
       "rank": 3,
-      "selected_at": "2026-12-24",
+      "selected_at": "2026-12-27",
       "conditions": {
         "capacity_gap": {
           "value": null,
@@ -127,7 +127,7 @@
       "auto_selected": true,
       "rs_score": 70.5,
       "rank": 4,
-      "selected_at": "2026-12-24",
+      "selected_at": "2026-12-27",
       "conditions": {
         "capacity_gap": {
           "value": null,
@@ -164,7 +164,7 @@
       "auto_selected": true,
       "rs_score": 60.9,
       "rank": 5,
-      "selected_at": "2026-12-24",
+      "selected_at": "2026-12-27",
       "conditions": {
         "capacity_gap": {
           "value": null,

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T21:50:25.491352+00:00",
+  "generated_at": "2026-12-27T21:16:49.311211+00:00",
   "config_version": "0.1.0",
   "method": {
     "definition_ko": "벤치마크 대비 초과수익 기반 상대강도(RS) 모멘텀 상위 종목",
@@ -73,30 +73,30 @@
           {
             "period": "r3m",
             "return_pct": 38.87,
-            "benchmark_pct": -25.46,
-            "excess_pct": 64.33,
+            "benchmark_pct": -25.24,
+            "excess_pct": 64.11,
             "percentile": 93.2,
             "weight": 0.4
           },
           {
             "period": "r6m",
             "return_pct": 58.53,
-            "benchmark_pct": -42.69,
-            "excess_pct": 101.22,
+            "benchmark_pct": -36.05,
+            "excess_pct": 94.58,
             "percentile": 93.2,
             "weight": 0.3
           },
           {
             "period": "r12m",
             "return_pct": 189.29,
-            "benchmark_pct": 27.07,
-            "excess_pct": 162.22,
+            "benchmark_pct": 25.9,
+            "excess_pct": 163.39,
             "percentile": 93.2,
             "weight": 0.3
           }
         ],
         "rs_score": 93.2,
-        "rs_excess_sum_pct": 104.76,
+        "rs_excess_sum_pct": 103.03,
         "rank": 1
       },
       {
@@ -115,30 +115,30 @@
           {
             "period": "r3m",
             "return_pct": 35.4,
-            "benchmark_pct": -25.46,
-            "excess_pct": 60.86,
+            "benchmark_pct": -25.24,
+            "excess_pct": 60.64,
             "percentile": 88.6,
             "weight": 0.4
           },
           {
             "period": "r6m",
             "return_pct": 59.71,
-            "benchmark_pct": -42.69,
-            "excess_pct": 102.4,
+            "benchmark_pct": -36.05,
+            "excess_pct": 95.76,
             "percentile": 97.7,
             "weight": 0.3
           },
           {
             "period": "r12m",
             "return_pct": 77.48,
-            "benchmark_pct": 27.07,
-            "excess_pct": 50.41,
+            "benchmark_pct": 25.9,
+            "excess_pct": 51.58,
             "percentile": 84.1,
             "weight": 0.3
           }
         ],
         "rs_score": 90.0,
-        "rs_excess_sum_pct": 70.19,
+        "rs_excess_sum_pct": 68.46,
         "rank": 2
       },
       {
@@ -157,30 +157,30 @@
           {
             "period": "r3m",
             "return_pct": 46.37,
-            "benchmark_pct": -25.46,
-            "excess_pct": 71.83,
+            "benchmark_pct": -25.24,
+            "excess_pct": 71.61,
             "percentile": 97.7,
             "weight": 0.4
           },
           {
             "period": "r6m",
             "return_pct": 32.34,
-            "benchmark_pct": -42.69,
-            "excess_pct": 75.03,
+            "benchmark_pct": -36.05,
+            "excess_pct": 68.39,
             "percentile": 79.5,
             "weight": 0.3
           },
           {
             "period": "r12m",
             "return_pct": 57.39,
-            "benchmark_pct": 27.07,
-            "excess_pct": 30.32,
+            "benchmark_pct": 25.9,
+            "excess_pct": 31.5,
             "percentile": 75.0,
             "weight": 0.3
           }
         ],
         "rs_score": 85.5,
-        "rs_excess_sum_pct": 60.34,
+        "rs_excess_sum_pct": 58.61,
         "rank": 3
       },
       {
@@ -199,30 +199,30 @@
           {
             "period": "r3m",
             "return_pct": 19.09,
-            "benchmark_pct": -25.46,
-            "excess_pct": 44.56,
+            "benchmark_pct": -25.24,
+            "excess_pct": 44.34,
             "percentile": 70.5,
             "weight": 0.4
           },
           {
             "period": "r6m",
             "return_pct": 55.93,
-            "benchmark_pct": -42.69,
-            "excess_pct": 98.62,
+            "benchmark_pct": -36.05,
+            "excess_pct": 91.98,
             "percentile": 88.6,
             "weight": 0.3
           },
           {
             "period": "r12m",
             "return_pct": 28.31,
-            "benchmark_pct": 27.07,
-            "excess_pct": 1.24,
+            "benchmark_pct": 25.9,
+            "excess_pct": 2.41,
             "percentile": 52.3,
             "weight": 0.3
           }
         ],
         "rs_score": 70.5,
-        "rs_excess_sum_pct": 47.78,
+        "rs_excess_sum_pct": 46.05,
         "rank": 4
       },
       {
@@ -241,30 +241,30 @@
           {
             "period": "r3m",
             "return_pct": 29.87,
-            "benchmark_pct": -25.46,
-            "excess_pct": 55.33,
+            "benchmark_pct": -25.24,
+            "excess_pct": 55.11,
             "percentile": 84.1,
             "weight": 0.4
           },
           {
             "period": "r6m",
             "return_pct": -9.09,
-            "benchmark_pct": -42.69,
-            "excess_pct": 33.6,
+            "benchmark_pct": -36.05,
+            "excess_pct": 26.96,
             "percentile": 11.4,
             "weight": 0.3
           },
           {
             "period": "r12m",
             "return_pct": 70.91,
-            "benchmark_pct": 27.07,
-            "excess_pct": 43.83,
+            "benchmark_pct": 25.9,
+            "excess_pct": 45.01,
             "percentile": 79.5,
             "weight": 0.3
           }
         ],
         "rs_score": 60.9,
-        "rs_excess_sum_pct": 45.36,
+        "rs_excess_sum_pct": 43.63,
         "rank": 5
       }
     ]
