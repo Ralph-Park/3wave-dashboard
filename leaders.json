@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:44:57.801910+00:00",
+  "generated_at": "2026-12-31T22:30:22.033373+00:00",
   "config_version": "0.1.0",
   "method": {
     "definition_ko": "벤치마크 대비 초과수익 기반 상대강도(RS) 모멘텀 상위 종목",
@@ -61,8 +61,8 @@
         "symbol": "028050.KS",
         "name": "삼성E&A",
         "exchange": "KOSPI",
-        "sector": "건축기술, 엔지니어링 및 관련 기술 서비스업",
-        "products": "산업설비,건물,구축물,토목시설의 설계,시공,공사감리",
+        "sector": null,
+        "products": null,
         "market_cap": 13367200000000,
         "price": 68100.0,
         "as_of": "2026-12-30",
@@ -73,38 +73,38 @@
           {
             "period": "r3m",
             "return_pct": 44.43,
-            "benchmark_pct": -23.97,
-            "excess_pct": 68.4,
+            "benchmark_pct": -24.64,
+            "excess_pct": 69.07,
             "percentile": 93.5,
             "weight": 0.4
           },
           {
             "period": "r6m",
             "return_pct": 64.29,
-            "benchmark_pct": -41.34,
-            "excess_pct": 105.64,
+            "benchmark_pct": -38.44,
+            "excess_pct": 102.74,
             "percentile": 97.8,
             "weight": 0.3
           },
           {
             "period": "r12m",
             "return_pct": 179.28,
-            "benchmark_pct": 30.99,
-            "excess_pct": 148.29,
+            "benchmark_pct": 27.64,
+            "excess_pct": 151.64,
             "percentile": 93.5,
             "weight": 0.3
           }
         ],
         "rs_score": 94.8,
-        "rs_excess_sum_pct": 103.54,
+        "rs_excess_sum_pct": 103.94,
         "rank": 1
       },
       {
         "symbol": "018260.KS",
         "name": "삼성에스디에스",
         "exchange": "KOSPI",
-        "sector": "컴퓨터 프로그래밍, 시스템 통합 및 관리업",
-        "products": "IT서비스, 물류BPO",
+        "sector": null,
+        "products": null,
         "market_cap": 23127700000000,
         "price": 298000.0,
         "as_of": "2026-12-30",
@@ -115,38 +115,38 @@
           {
             "period": "r3m",
             "return_pct": 37.64,
-            "benchmark_pct": -23.97,
-            "excess_pct": 61.61,
+            "benchmark_pct": -24.64,
+            "excess_pct": 62.28,
             "percentile": 89.1,
             "weight": 0.4
           },
           {
             "period": "r6m",
             "return_pct": 56.92,
-            "benchmark_pct": -41.34,
-            "excess_pct": 98.27,
+            "benchmark_pct": -38.44,
+            "excess_pct": 95.37,
             "percentile": 93.5,
             "weight": 0.3
           },
           {
             "period": "r12m",
             "return_pct": 76.15,
-            "benchmark_pct": 30.99,
-            "excess_pct": 45.16,
+            "benchmark_pct": 27.64,
+            "excess_pct": 48.5,
             "percentile": 80.4,
             "weight": 0.3
           }
         ],
         "rs_score": 87.8,
-        "rs_excess_sum_pct": 67.67,
+        "rs_excess_sum_pct": 68.07,
         "rank": 2
       },
       {
         "symbol": "064400.KS",
         "name": "LG씨엔에스",
         "exchange": "KOSPI",
-        "sector": "컴퓨터 프로그래밍, 시스템 통합 및 관리업",
-        "products": "컨설팅, 시스템 구축/운영, 토탈 아웃소싱 및 AI, 클라우드·스마트팩토리 등 IT신기술 기반의 DX사업",
+        "sector": null,
+        "products": null,
         "market_cap": 10386200000000,
         "price": 106600.0,
         "as_of": "2026-12-30",
@@ -157,38 +157,38 @@
           {
             "period": "r3m",
             "return_pct": 53.82,
-            "benchmark_pct": -23.97,
-            "excess_pct": 77.79,
+            "benchmark_pct": -24.64,
+            "excess_pct": 78.46,
             "percentile": 97.8,
             "weight": 0.4
           },
           {
             "period": "r6m",
             "return_pct": 43.4,
-            "benchmark_pct": -41.34,
-            "excess_pct": 84.74,
+            "benchmark_pct": -38.44,
+            "excess_pct": 81.84,
             "percentile": 84.8,
             "weight": 0.3
           },
           {
             "period": "r12m",
             "return_pct": 69.76,
-            "benchmark_pct": 30.99,
-            "excess_pct": 38.77,
+            "benchmark_pct": 27.64,
+            "excess_pct": 42.12,
             "percentile": 76.1,
             "weight": 0.3
           }
         ],
         "rs_score": 87.4,
-        "rs_excess_sum_pct": 68.17,
+        "rs_excess_sum_pct": 68.57,
         "rank": 3
       },
       {
         "symbol": "068270.KS",
         "name": "셀트리온",
         "exchange": "KOSPI",
-        "sector": "기초 의약물질 제조업",
-        "products": "램시마, 트룩시마, 허쥬마",
+        "sector": null,
+        "products": null,
         "market_cap": 53854000000000,
         "price": 232500.0,
         "as_of": "2026-12-30",
@@ -199,38 +199,38 @@
           {
             "period": "r3m",
             "return_pct": 29.96,
-            "benchmark_pct": -23.97,
-            "excess_pct": 53.93,
+            "benchmark_pct": -24.64,
+            "excess_pct": 54.6,
             "percentile": 80.4,
             "weight": 0.4
           },
           {
             "period": "r6m",
             "return_pct": 40.14,
-            "benchmark_pct": -41.34,
-            "excess_pct": 81.49,
+            "benchmark_pct": -38.44,
+            "excess_pct": 78.59,
             "percentile": 80.4,
             "weight": 0.3
           },
           {
             "period": "r12m",
             "return_pct": 32.51,
-            "benchmark_pct": 30.99,
-            "excess_pct": 1.52,
+            "benchmark_pct": 27.64,
+            "excess_pct": 4.87,
             "percentile": 58.7,
             "weight": 0.3
           }
         ],
         "rs_score": 73.9,
-        "rs_excess_sum_pct": 46.47,
+        "rs_excess_sum_pct": 46.88,
         "rank": 4
       },
       {
         "symbol": "180640.KS",
         "name": "한진칼",
         "exchange": "KOSPI",
-        "sector": "기타 금융업",
-        "products": "지주사업, 경영자문 및 컨설팅",
+        "sector": null,
+        "products": null,
         "market_cap": 11015800000000,
         "price": 165800.0,
         "as_of": "2026-12-30",
@@ -241,30 +241,30 @@
           {
             "period": "r3m",
             "return_pct": 21.73,
-            "benchmark_pct": -23.97,
-            "excess_pct": 45.7,
+            "benchmark_pct": -24.64,
+            "excess_pct": 46.37,
             "percentile": 67.4,
             "weight": 0.4
           },
           {
             "period": "r6m",
             "return_pct": 43.92,
-            "benchmark_pct": -41.34,
-            "excess_pct": 85.26,
+            "benchmark_pct": -38.44,
+            "excess_pct": 82.37,
             "percentile": 89.1,
             "weight": 0.3
           },
           {
             "period": "r12m",
             "return_pct": 42.27,
-            "benchmark_pct": 30.99,
-            "excess_pct": 11.28,
+            "benchmark_pct": 27.64,
+            "excess_pct": 14.62,
             "percentile": 67.4,
             "weight": 0.3
           }
         ],
         "rs_score": 73.9,
-        "rs_excess_sum_pct": 47.24,
+        "rs_excess_sum_pct": 47.65,
         "rank": 5
       }
     ]
